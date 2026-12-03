@@ -265,7 +265,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Medium | 2026-05-21 |
 | [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-21 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Medium | 2026-05-21 |
-| [The Budget Line](./practice/sql/the-budget-line) | SQL | Easy | 2026-05-20 |
+| [The Budget Line](./practice/sql/the-budget-line) | SQL | Medium | 2026-05-20 |
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-05-19 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-05-19 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-05-19 |
