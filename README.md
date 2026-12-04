@@ -143,7 +143,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-09-08 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Medium | 2026-09-08 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-09-07 |
-| [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-09-06 |
+| [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Easy | 2026-09-06 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-09-06 |
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-06 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Medium | 2026-09-05 |
