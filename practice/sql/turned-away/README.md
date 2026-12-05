@@ -2,7 +2,7 @@
 
 *Every gate keeps a record of who it stopped.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/turned_away)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/turned_away)
 
 ## How it went
 
