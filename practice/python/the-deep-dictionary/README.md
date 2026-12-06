@@ -2,7 +2,7 @@
 
 *One key goes further than the rest.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_deep_dictionary)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_deep_dictionary)
 
 ## How it went
 
