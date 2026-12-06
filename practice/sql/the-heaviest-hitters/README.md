@@ -2,7 +2,7 @@
 
 *A handful of impressions earn more than the rest combined. Bring them to the top.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_heaviest_hitters)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heaviest_hitters)
 
 ## How it went
 
