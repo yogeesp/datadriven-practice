@@ -2,7 +2,7 @@
 
 *Some AWS services quietly drain the budget.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_drain)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_drain)
 
 ## How it went
 
