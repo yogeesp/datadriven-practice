@@ -2,7 +2,7 @@
 
 *The log wrapped on itself. The order is still there, just not where you would look.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_overwritten_hour)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_overwritten_hour)
 
 ## How it went
 
