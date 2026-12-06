@@ -2,7 +2,7 @@
 
 *What counts as good depends on the company you keep.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_above_average)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_above_average)
 
 ## How it went
 

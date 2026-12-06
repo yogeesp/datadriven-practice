@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-10-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Medium | 2026-10-17 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-17 |
-| [The Above Average](./practice/sql/the-above-average) | SQL | Medium | 2026-10-16 |
+| [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-10-16 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-16 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-10-14 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-14 |
