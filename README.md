@@ -176,7 +176,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-08-29 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-08-29 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-29 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Easy | 2026-08-29 |
+| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-08-29 |
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-08-29 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-08-29 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-08-29 |

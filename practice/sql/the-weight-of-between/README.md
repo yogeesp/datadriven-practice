@@ -2,7 +2,7 @@
 
 *Between the floor and the ceiling, the ledger keeps its quiet accounts. Sort what rests there.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_weight_of_between)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_between)
 
 ## How it went
 
