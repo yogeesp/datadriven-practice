@@ -2,7 +2,7 @@
 
 *Human-readable availability labels.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/stock_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/stock_status)
 
 ## How it went
 
