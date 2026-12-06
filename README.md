@@ -202,7 +202,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Easy | 2026-08-26 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Medium | 2026-08-26 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-08-25 |
-| [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Easy | 2026-08-25 |
+| [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-25 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-25 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-25 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-08-25 |
