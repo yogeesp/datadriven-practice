@@ -2,7 +2,7 @@
 
 *The reachability split.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/email_census)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/email_census)
 
 ## How it went
 
