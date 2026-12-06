@@ -2,7 +2,7 @@
 
 *Category by category. How did they do?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/category_sales_summary)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/category_sales_summary)
 
 ## How it went
 
