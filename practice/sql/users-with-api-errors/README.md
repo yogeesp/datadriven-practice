@@ -2,7 +2,7 @@
 
 *Count unique users who have triggered an API error response*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_with_api_errors)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_with_api_errors)
 
 ## How it went
 

@@ -200,7 +200,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Medium | 2026-08-26 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-08-26 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Easy | 2026-08-26 |
-| [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Medium | 2026-08-26 |
+| [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-08-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-25 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-25 |
