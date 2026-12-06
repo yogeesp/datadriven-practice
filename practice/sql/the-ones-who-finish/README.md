@@ -2,7 +2,7 @@
 
 *Plenty of members press play. Far fewer reach the final rep. Find the formats that hold them.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_who_finish)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_finish)
 
 ## How it went
 
