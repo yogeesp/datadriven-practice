@@ -2,7 +2,7 @@
 
 *The search bar never lies about what people actually want.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/everybody_wants_a_bigger_screen)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/everybody_wants_a_bigger_screen)
 
 ## How it went
 

@@ -96,7 +96,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-09-25 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-09-25 |
 | [Price Check](./practice/sql/price-check) | SQL | Easy | 2026-09-25 |
-| [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Easy | 2026-09-25 |
+| [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-09-25 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-09-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-09-23 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-23 |
