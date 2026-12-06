@@ -2,7 +2,7 @@
 
 *When traffic spikes, some endpoints get buried. How many crossed the line?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_traffic_endpoints_in_february)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_traffic_endpoints_in_february)
 
 ## How it went
 
