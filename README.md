@@ -161,7 +161,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-08-30 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-08-30 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-08-30 |
-| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Easy | 2026-08-30 |
+| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-08-30 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-30 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-08-30 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-08-30 |
