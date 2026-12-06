@@ -2,7 +2,7 @@
 
 *The longest deployment. Full ID.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/longest_deploy_with_full_identifier)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/longest_deploy_with_full_identifier)
 
 ## How it went
 
