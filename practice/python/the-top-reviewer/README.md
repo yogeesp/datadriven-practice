@@ -2,7 +2,7 @@
 
 *One restaurant receives the most feedback - which one?*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_top_reviewer)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_top_reviewer)
 
 ## How it went
 
