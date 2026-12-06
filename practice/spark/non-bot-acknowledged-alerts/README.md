@@ -2,7 +2,7 @@
 
 *Human-acknowledged alerts only.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/non_bot_acknowledged_alerts)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/non_bot_acknowledged_alerts)
 
 ## How it went
 
