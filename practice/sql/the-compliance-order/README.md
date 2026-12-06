@@ -2,7 +2,7 @@
 
 *Token scopes need to be in the right sequence before the audit.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_compliance_order)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_compliance_order)
 
 ## How it went
 
