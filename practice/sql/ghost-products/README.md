@@ -2,7 +2,7 @@
 
 *Listed but never sold. The shelves collect dust.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/ghost_products)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/ghost_products)
 
 ## How it went
 

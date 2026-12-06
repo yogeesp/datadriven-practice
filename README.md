@@ -206,7 +206,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-08-25 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-08-25 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-08-25 |
-| [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-08-25 |
+| [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-08-25 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-08-25 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-08-25 |
