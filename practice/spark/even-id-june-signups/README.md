@@ -2,7 +2,7 @@
 
 *Odd IDs, even IDs. The filter is precise.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/even_id_june_signups)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/even_id_june_signups)
 
 ## How it went
 
