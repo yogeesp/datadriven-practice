@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Even-ID June Signups](./practice/spark/even-id-june-signups) | Spark | Easy | 2026-09-27 |
 | [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-09-26 |
-| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-09-26 |
+| [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-09-26 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-26 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-09-26 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-09-26 |

@@ -2,7 +2,7 @@
 
 *Errors sorted by how much they hurt.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/error_severity_buckets)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/error_severity_buckets)
 
 ## How it went
 
