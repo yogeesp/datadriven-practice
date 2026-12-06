@@ -2,7 +2,7 @@
 
 *Zero transactions is still a data point. Count everyone.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/engagement_gap)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/engagement_gap)
 
 ## How it went
 
