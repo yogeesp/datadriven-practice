@@ -2,7 +2,7 @@
 
 *Not every screen earns the build. Find the ones that do.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/prime_real_estate)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/prime_real_estate)
 
 ## How it went
 
