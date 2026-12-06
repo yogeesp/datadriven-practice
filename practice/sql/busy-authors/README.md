@@ -2,7 +2,7 @@
 
 *Some developers spread their commits everywhere.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/busy_authors)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/busy_authors)
 
 ## How it went
 

@@ -172,7 +172,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-08-29 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Easy | 2026-08-29 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-08-29 |
-| [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-08-29 |
+| [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-08-29 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-08-29 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-08-29 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-08-29 |
