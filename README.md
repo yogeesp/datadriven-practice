@@ -274,7 +274,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Medium | 2026-05-17 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-05-15 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-14 |
-| [Top Per Category](./practice/sql/top-per-category) | SQL | Hard | 2026-05-14 |
+| [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |
 | [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-05-12 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-05-10 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-04-29 |

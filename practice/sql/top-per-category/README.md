@@ -2,7 +2,7 @@
 
 *Every category has a champion. Crown them all.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_per_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_per_category)
 
 ## How it went
 
