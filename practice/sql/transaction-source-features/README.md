@@ -2,7 +2,7 @@
 
 *One pipeline reviewed them. What did it see?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/transaction_source_features)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/transaction_source_features)
 
 ## How it went
 
