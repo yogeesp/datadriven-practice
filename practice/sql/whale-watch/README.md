@@ -2,7 +2,7 @@
 
 *The accounts driving the top line.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/whale_watch)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/whale_watch)
 
 ## How it went
 
