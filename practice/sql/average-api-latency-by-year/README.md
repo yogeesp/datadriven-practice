@@ -2,7 +2,7 @@
 
 *Latency year over year. Is it getting better?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_api_latency_by_year)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_api_latency_by_year)
 
 ## How it went
 
