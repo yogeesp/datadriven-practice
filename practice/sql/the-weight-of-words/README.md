@@ -2,7 +2,7 @@
 
 *Verbose commits. Risky changes?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_weight_of_words)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_words)
 
 ## How it went
 
