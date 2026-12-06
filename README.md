@@ -216,7 +216,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-08-23 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-08-23 |
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-08-23 |
-| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Medium | 2026-08-23 |
+| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-08-23 |
 | [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-08-22 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-08-22 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-08-22 |

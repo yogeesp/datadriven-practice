@@ -2,7 +2,7 @@
 
 *Longer sessions, more pages? Check.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_engagement_curve)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_engagement_curve)
 
 ## How it went
 
