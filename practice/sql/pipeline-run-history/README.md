@@ -2,7 +2,7 @@
 
 *The lineage trail.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/pipeline_run_history)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/pipeline_run_history)
 
 ## How it went
 
