@@ -2,7 +2,7 @@
 
 *First purchase to last. The full spending arc.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/transaction_timeline)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/transaction_timeline)
 
 ## How it went
 
