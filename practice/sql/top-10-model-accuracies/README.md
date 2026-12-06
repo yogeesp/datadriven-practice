@@ -2,7 +2,7 @@
 
 *When the scores tie at the top, someone still has to be first.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_10_model_accuracies)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_10_model_accuracies)
 
 ## How it went
 
