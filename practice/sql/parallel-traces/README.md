@@ -2,7 +2,7 @@
 
 *Same experiment. Different variants. Who overlaps?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/parallel_traces)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/parallel_traces)
 
 ## How it went
 

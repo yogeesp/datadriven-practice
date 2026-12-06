@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Medium | 2026-09-20 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Hard | 2026-09-19 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Hard | 2026-09-18 |
-| [Parallel Traces](./practice/sql/parallel-traces) | SQL | Medium | 2026-09-16 |
+| [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-09-16 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-09-15 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-09-14 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-09-14 |
