@@ -182,7 +182,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Easy | 2026-08-29 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Easy | 2026-08-29 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-08-29 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-08-29 |
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-08-29 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-08-29 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-27 |

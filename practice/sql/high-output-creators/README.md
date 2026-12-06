@@ -2,7 +2,7 @@
 
 *High engagement creators.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_output_creators)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_output_creators)
 
 ## How it went
 
