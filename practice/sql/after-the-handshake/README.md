@@ -2,7 +2,7 @@
 
 *The first call is a promise. Judge the ones that follow.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/after_the_handshake)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/after_the_handshake)
 
 ## How it went
 
