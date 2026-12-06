@@ -2,7 +2,7 @@
 
 *The models that actually perform.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_performing_models)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_performing_models)
 
 ## How it went
 
