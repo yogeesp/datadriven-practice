@@ -2,7 +2,7 @@
 
 *Monthly reach, campaign by campaign.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/who_we_reached)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/who_we_reached)
 
 ## How it went
 
