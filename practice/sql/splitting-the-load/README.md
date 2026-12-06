@@ -2,7 +2,7 @@
 
 *The heaviest bills each team carries.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/splitting_the_load)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/splitting_the_load)
 
 ## How it went
 
