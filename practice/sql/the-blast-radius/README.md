@@ -2,7 +2,7 @@
 
 *A reliability scoreboard for deploy teams.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_blast_radius)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_blast_radius)
 
 ## How it went
 
