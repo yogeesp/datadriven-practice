@@ -252,7 +252,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Easy | 2026-08-08 |
 | [Echo Chamber](./practice/sql/echo-chamber) | SQL | Medium | 2026-08-08 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-07-24 |
-| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-07-24 |
+| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-07-24 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-07-24 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-07-24 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-07-23 |
