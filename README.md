@@ -118,7 +118,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Easy | 2026-09-13 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-09-12 |
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-12 |
-| [Against the Clock](./practice/sql/against-the-clock) | SQL | Easy | 2026-09-12 |
+| [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-09-12 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-09-12 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-09-12 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-12 |

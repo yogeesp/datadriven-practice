@@ -2,7 +2,7 @@
 
 *Promised by noon. Delivered at midnight.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/against_the_clock)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/against_the_clock)
 
 ## How it went
 
