@@ -2,7 +2,7 @@
 
 *Some migrations don't stick. Find the databases where they keep coming undone.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_undone)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_undone)
 
 ## How it went
 
