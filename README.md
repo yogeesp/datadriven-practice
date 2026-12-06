@@ -150,7 +150,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-09-04 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-09-03 |
 | [The Top Reviewer](./practice/python/the-top-reviewer) | Python | Easy | 2026-09-03 |
-| [Top CPU Pods per Namespace](./practice/sql/top-cpu-pods-per-namespace) | SQL | Hard | 2026-09-03 |
+| [Top CPU Pods per Namespace](./practice/sql/top-cpu-pods-per-namespace) | SQL | Medium | 2026-09-03 |
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-09-02 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-08-31 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-08-31 |

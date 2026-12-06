@@ -2,7 +2,7 @@
 
 *The two most CPU-hungry pods in each namespace.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_cpu_pods_per_namespace)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_cpu_pods_per_namespace)
 
 ## How it went
 
