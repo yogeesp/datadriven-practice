@@ -2,7 +2,7 @@
 
 *The best answers cost the least time. Find the ones that pay off.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/return_on_patience)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/return_on_patience)
 
 ## How it went
 
