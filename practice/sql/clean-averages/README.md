@@ -2,7 +2,7 @@
 
 *Merchandising only cares about the categories customers actually rate.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/clean_averages)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/clean_averages)
 
 ## How it went
 
