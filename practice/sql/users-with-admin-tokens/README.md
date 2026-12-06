@@ -2,7 +2,7 @@
 
 *Admin tokens. Who holds them?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_with_admin_tokens)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_with_admin_tokens)
 
 ## How it went
 
