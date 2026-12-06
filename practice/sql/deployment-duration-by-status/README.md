@@ -2,7 +2,7 @@
 
 *Fast deploys versus slow ones. By outcome.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/deployment_duration_by_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/deployment_duration_by_status)
 
 ## How it went
 
