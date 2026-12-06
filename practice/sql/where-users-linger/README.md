@@ -2,7 +2,7 @@
 
 *Attention is the scarcest resource. Find the platform that holds it longest.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_users_linger)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/where_users_linger)
 
 ## How it went
 
