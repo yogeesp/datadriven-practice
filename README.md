@@ -284,7 +284,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-04-28 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-04-28 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-04-22 |
-| [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Medium | 2026-04-22 |
+| [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-04-22 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-04-22 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-04-22 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-04-22 |

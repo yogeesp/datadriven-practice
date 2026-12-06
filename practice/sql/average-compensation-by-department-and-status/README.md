@@ -2,7 +2,7 @@
 
 *Average compensation. Department by department.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_compensation_by_department_and_status)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_compensation_by_department_and_status)
 
 ## How it went
 
