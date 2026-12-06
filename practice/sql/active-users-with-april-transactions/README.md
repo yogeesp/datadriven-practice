@@ -2,7 +2,7 @@
 
 *Active accounts that also opened their wallets. How many?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/active_users_with_april_transactions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/active_users_with_april_transactions)
 
 ## How it went
 
