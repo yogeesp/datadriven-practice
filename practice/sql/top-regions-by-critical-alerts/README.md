@@ -2,7 +2,7 @@
 
 *Which regions have the highest volume of critical alerts*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_regions_by_critical_alerts)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_regions_by_critical_alerts)
 
 ## How it went
 
