@@ -2,7 +2,7 @@
 
 *The first letter is a fingerprint. Read the crowd by it.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/what_s_in_a_name)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/what_s_in_a_name)
 
 ## How it went
 
