@@ -187,7 +187,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-27 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-08-26 |
-| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Easy | 2026-08-26 |
+| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-08-26 |
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-08-26 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-08-26 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-08-26 |

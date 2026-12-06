@@ -2,7 +2,7 @@
 
 *Queries starting with 'g'.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/search_terms_starting_with_g)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/search_terms_starting_with_g)
 
 ## How it went
 
