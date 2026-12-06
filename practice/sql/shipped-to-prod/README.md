@@ -2,7 +2,7 @@
 
 *Every environment keeps its own tally. Read the funnel.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/shipped_to_prod)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/shipped_to_prod)
 
 ## How it went
 
