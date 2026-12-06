@@ -2,7 +2,7 @@
 
 *One month, every customer, every dollar accounted for.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deep_pockets)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/deep_pockets)
 
 ## How it went
 
