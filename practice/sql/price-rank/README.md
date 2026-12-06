@@ -2,7 +2,7 @@
 
 *In every category, someone charges the most. Who's on top?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/price_rank)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/price_rank)
 
 ## How it went
 
