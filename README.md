@@ -292,7 +292,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Sanitize Field](./practice/python/sanitize-field) | Python | Easy | 2026-04-21 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-04-21 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-04-21 |
-| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-04-21 |
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-04-21 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-04-21 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-04-21 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-04-20 |

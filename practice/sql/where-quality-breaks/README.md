@@ -2,7 +2,7 @@
 
 *Which tables the checks keep flagging.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_quality_breaks)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_quality_breaks)
 
 ## How it went
 
