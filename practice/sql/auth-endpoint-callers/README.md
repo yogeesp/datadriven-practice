@@ -2,7 +2,7 @@
 
 *Every door into the system has a name on it. The audit wants every name.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/auth_endpoint_callers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/auth_endpoint_callers)
 
 ## How it went
 
