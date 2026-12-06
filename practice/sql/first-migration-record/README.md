@@ -2,7 +2,7 @@
 
 *The very first migration. Where it all began.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/first_migration_record)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_migration_record)
 
 ## How it went
 
