@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-09-25 |
 | [Price Check](./practice/sql/price-check) | SQL | Easy | 2026-09-25 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Easy | 2026-09-25 |
-| [Second Purchase](./practice/sql/second-purchase) | SQL | Hard | 2026-09-25 |
+| [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-09-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-09-23 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-23 |
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-09-23 |
