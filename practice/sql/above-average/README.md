@@ -2,7 +2,7 @@
 
 *Products beating the catalog average.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/above_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_average)
 
 ## How it went
 
