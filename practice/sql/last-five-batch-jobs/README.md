@@ -2,7 +2,7 @@
 
 *The last 5. A quick tail check.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/last_five_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/last_five_batch_jobs)
 
 ## How it went
 
