@@ -2,7 +2,7 @@
 
 *Not the biggest, not the smallest. The overlooked middle.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_middle)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_quiet_middle)
 
 ## How it went
 
