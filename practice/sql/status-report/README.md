@@ -2,7 +2,7 @@
 
 *Where are orders getting stuck?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/status_report)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/status_report)
 
 ## How it went
 
