@@ -2,7 +2,7 @@
 
 *Every search is a question someone needed answered. Count the people asking.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/who_s_looking)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/who_s_looking)
 
 ## How it went
 
