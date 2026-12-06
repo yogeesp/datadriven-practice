@@ -271,7 +271,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-05-19 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-05-19 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-05-18 |
-| [New User Purchases](./practice/sql/new-user-purchases) | SQL | Medium | 2026-05-17 |
+| [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-05-17 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-05-15 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-14 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |

@@ -2,7 +2,7 @@
 
 *What's this year's signup cohort worth so far?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/new_user_purchases)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/new_user_purchases)
 
 ## How it went
 
