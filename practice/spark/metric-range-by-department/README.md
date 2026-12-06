@@ -2,7 +2,7 @@
 
 *Where each team's numbers sit, low to high.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/metric_range_by_department)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/metric_range_by_department)
 
 ## How it went
 
