@@ -2,7 +2,7 @@
 
 *Mobile engagement, device by device.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/mobile_event_counts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/mobile_event_counts)
 
 ## How it went
 
