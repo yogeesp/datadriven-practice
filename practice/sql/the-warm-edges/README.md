@@ -2,7 +2,7 @@
 
 *Some edges keep the cache warm. Measure what they carry.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_warm_edges)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_warm_edges)
 
 ## How it went
 
