@@ -2,7 +2,7 @@
 
 *Every character in the string tells a story.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/char_profile)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/char_profile)
 
 ## How it went
 
