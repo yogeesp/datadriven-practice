@@ -2,7 +2,7 @@
 
 *Some services quietly burn more than the rest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_money_burns)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_burns)
 
 ## How it went
 
