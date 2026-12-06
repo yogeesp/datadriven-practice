@@ -2,7 +2,7 @@
 
 *Pipelines barely moving data.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_throughput_pipelines)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/low_throughput_pipelines)
 
 ## How it went
 

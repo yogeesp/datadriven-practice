@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-09-25 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Easy | 2026-09-25 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-09-25 |
-| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Easy | 2026-09-25 |
+| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-09-25 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-09-25 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-09-25 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-09-25 |
