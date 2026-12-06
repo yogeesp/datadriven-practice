@@ -269,7 +269,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-05-19 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-05-19 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-05-19 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-05-19 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-05-19 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-05-18 |
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-05-17 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-05-15 |

@@ -2,7 +2,7 @@
 
 *Only the top few clear the bar.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/bronze_medal)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/bronze_medal)
 
 ## How it went
 
