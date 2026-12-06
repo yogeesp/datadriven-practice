@@ -2,7 +2,7 @@
 
 *The platform team owns a lot of flags.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/platform_team_feature_flags)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/platform_team_feature_flags)
 
 ## How it went
 
