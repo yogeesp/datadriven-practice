@@ -2,7 +2,7 @@
 
 *Old data. Still matters.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_legacy_hunt)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_legacy_hunt)
 
 ## How it went
 

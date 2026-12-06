@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Easy | 2026-09-11 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-09-11 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-09-11 |
-| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Easy | 2026-09-11 |
+| [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-11 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-09-11 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-09-11 |
 | [Total Hours Between Consecutive Events](./practice/sql/total-hours-between-consecutive-events) | SQL | Hard | 2026-09-11 |
