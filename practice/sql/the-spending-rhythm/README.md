@@ -2,7 +2,7 @@
 
 *Every month tells a spending story, user by user.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_spending_rhythm)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_spending_rhythm)
 
 ## How it went
 
