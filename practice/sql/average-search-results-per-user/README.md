@@ -2,7 +2,7 @@
 
 *How many results per searcher?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_search_results_per_user)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_search_results_per_user)
 
 ## How it went
 

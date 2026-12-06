@@ -126,7 +126,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Easy | 2026-09-12 |
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-09-12 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-09-11 |
-| [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Easy | 2026-09-11 |
+| [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-09-11 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-09-11 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-09-11 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-09-11 |
