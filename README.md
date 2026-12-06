@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Easy | 2026-10-23 |
 | [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-10-20 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-10-19 |
-| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Medium | 2026-10-19 |
+| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-10-19 |
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-10-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-17 |
 | [The Tail Trimmer](./practice/python/the-tail-trimmer) | Python | Easy | 2026-10-17 |

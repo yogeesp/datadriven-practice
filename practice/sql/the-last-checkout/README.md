@@ -2,7 +2,7 @@
 
 *Their last visit. Everything in the bag.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_last_checkout)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_last_checkout)
 
 ## How it went
 
