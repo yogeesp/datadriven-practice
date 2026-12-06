@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 |---|---|---|---|
 | [Metric Range by Department](./practice/spark/metric-range-by-department) | Spark | Medium | 2026-11-18 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Medium | 2026-11-18 |
-| [Power Users](./practice/sql/power-users) | SQL | Medium | 2026-11-18 |
+| [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
