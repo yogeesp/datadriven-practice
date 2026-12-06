@@ -2,7 +2,7 @@
 
 *Two extremes, one result: the busiest tokens and the quietest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/poles_apart)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/poles_apart)
 
 ## How it went
 
