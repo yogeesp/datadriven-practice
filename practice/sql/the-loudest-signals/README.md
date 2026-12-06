@@ -2,7 +2,7 @@
 
 *Only the extremes make the list.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
 
 ## How it went
 
