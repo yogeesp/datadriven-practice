@@ -2,7 +2,7 @@
 
 *Something is missing from the sequence.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_missing_number)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_missing_number)
 
 ## How it went
 
