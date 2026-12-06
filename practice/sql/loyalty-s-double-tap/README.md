@@ -2,7 +2,7 @@
 
 *When a nudge and a banner team up.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/loyalty_s_double_tap)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/loyalty_s_double_tap)
 
 ## How it went
 
