@@ -2,7 +2,7 @@
 
 *5 seconds or less. Probably a bot.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/suspected_bot_sessions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/suspected_bot_sessions)
 
 ## How it went
 
