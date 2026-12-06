@@ -2,7 +2,7 @@
 
 *Same status, same pattern. Coincidence?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/echo_chamber)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/echo_chamber)
 
 ## How it went
 

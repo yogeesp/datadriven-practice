@@ -250,7 +250,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-08-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-08-10 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Easy | 2026-08-08 |
-| [Echo Chamber](./practice/sql/echo-chamber) | SQL | Medium | 2026-08-08 |
+| [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-08-08 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-07-24 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-07-24 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-07-24 |
