@@ -2,7 +2,7 @@
 
 *URL patterns, character by character.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/character_position_in_endpoint)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/character_position_in_endpoint)
 
 ## How it went
 
