@@ -2,7 +2,7 @@
 
 *The POST paths the traffic forgot.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ones_nobody_calls)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_nobody_calls)
 
 ## How it went
 
