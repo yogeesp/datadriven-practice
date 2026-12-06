@@ -166,7 +166,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Easy | 2026-08-30 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-08-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-08-30 |
-| [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Easy | 2026-08-30 |
+| [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-08-30 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-08-30 |
 | [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-08-29 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-08-29 |
