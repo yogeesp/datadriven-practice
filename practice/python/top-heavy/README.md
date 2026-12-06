@@ -2,7 +2,7 @@
 
 *The widest row leads, and everything below it narrows.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/top_heavy)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/top_heavy)
 
 ## How it went
 
