@@ -2,7 +2,7 @@
 
 *Power users don't just visit more. They do more things.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/behavioral_range)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/behavioral_range)
 
 ## How it went
 
