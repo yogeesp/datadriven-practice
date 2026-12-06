@@ -2,7 +2,7 @@
 
 *Ordinary hides in the middle. The story is at the extremes.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_far_ends)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_far_ends)
 
 ## How it went
 
