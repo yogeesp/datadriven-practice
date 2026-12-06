@@ -2,7 +2,7 @@
 
 *Some titles promise to walk you through it. Count the ones that say so out loud.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/read_the_manual)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/read_the_manual)
 
 ## How it went
 
