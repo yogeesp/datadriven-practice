@@ -2,7 +2,7 @@
 
 *Which content format keeps viewers watching the longest*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/average_watch_time_by_format)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_watch_time_by_format)
 
 ## How it went
 
