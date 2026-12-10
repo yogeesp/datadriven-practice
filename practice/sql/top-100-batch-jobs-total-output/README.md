@@ -1,6 +1,6 @@
 # Top 100 Batch Jobs Total Output
 
-*The hundred biggest jobs. Combined output.*
+*The heaviest work on the platform, ties and all, in one number.*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/top_100_batch_jobs_total_output)
 
