@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-12-11 |
 | [Metric Range by Department](./practice/spark/metric-range-by-department) | Spark | Hard | 2026-11-18 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-18 |
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
