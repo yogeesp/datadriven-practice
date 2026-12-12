@@ -1,6 +1,6 @@
 # The Ad Ledger
 
-*Annual ad revenue. On the record.*
+*One quarter closed. Nothing on either side of it counts.*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ad_ledger)
 
