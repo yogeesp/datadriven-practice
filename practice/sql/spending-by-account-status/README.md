@@ -1,6 +1,6 @@
 # Spending by Account Status
 
-*Segment user spending and activity by account status across the platform*
+*Most of the room never bought a thing. They still count.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/spending_by_account_status)
 
