@@ -1,0 +1,104 @@
+{
+  "components": [
+    {
+      "id": "s_1797084085118_0",
+      "name": "source",
+      "type": "source",
+      "tags": [
+        {
+          "tag": "History",
+          "values": [
+            "versioned (type 2)",
+            "kept 1 year"
+          ]
+        }
+      ],
+      "position": {
+        "x": 95,
+        "y": 96
+      }
+    },
+    {
+      "id": "s_1797084140108_2",
+      "name": "Intraday account",
+      "type": "consumer",
+      "position": {
+        "x": 104,
+        "y": 97
+      }
+    },
+    {
+      "id": "s_1797084154031_3",
+      "name": "Regulatory filing",
+      "type": "consumer",
+      "position": {
+        "x": 102,
+        "y": 100
+      }
+    },
+    {
+      "id": "s_1797084169468_4",
+      "name": "transform",
+      "type": "transform",
+      "tags": [
+        {
+          "tag": "Data quality",
+          "values": [
+            "schema",
+            "uniqueness",
+            "validity",
+            "completeness",
+            "severity warn"
+          ]
+        },
+        {
+          "tag": "Delivery",
+          "values": [
+            "exactly once"
+          ]
+        },
+        {
+          "tag": "Error handling",
+          "values": [
+            "no retries",
+            "send to dead-letter queue"
+          ]
+        },
+        {
+          "tag": "Late data",
+          "values": [
+            "watermark 10 min"
+          ]
+        },
+        {
+          "tag": "Freshness",
+          "values": [
+            "real-time"
+          ]
+        }
+      ],
+      "position": {
+        "x": 99,
+        "y": 95
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1797084085118_0",
+      "to": "s_1797084169468_4",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1797084169468_4",
+      "to": "s_1797084140108_2",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1797084169468_4",
+      "to": "s_1797084154031_3",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}
