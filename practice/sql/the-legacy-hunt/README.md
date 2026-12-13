@@ -12,7 +12,7 @@
 | Accepted | on the first submission |
 | Time | 3 min |
 | Hints | none |
-| Query complexity | O(n log n), the optimum is O(n) |
+| Query complexity | O(n), optimal |
 | Concepts | Date vs Timestamp, Deduplication, Query Basics, Timestamp Types, Filtering |
 
 The accepted solution is in [`solution.sql`](./solution.sql).
