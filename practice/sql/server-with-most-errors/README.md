@@ -2,7 +2,7 @@
 
 *One server stands out. Not in a good way.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/server_with_most_errors)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/server_with_most_errors)
 
 ## How it went
 
