@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-12-14 |
