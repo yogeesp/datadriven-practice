@@ -1,6 +1,6 @@
 # Return on Patience
 
-*The best answers cost the least time. Find the ones that pay off.*
+*Every call counts. Not every call lands.*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/return_on_patience)
 
