@@ -1,6 +1,6 @@
 # The Undone
 
-*Some migrations don't stick. Find the databases where they keep coming undone.*
+*Some migrations don't stick. Count where they keep coming undone.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_undone)
 
