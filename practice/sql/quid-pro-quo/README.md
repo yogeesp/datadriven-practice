@@ -2,7 +2,7 @@
 
 *Who keeps turning up on the same code?*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/quid_pro_quo)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/quid_pro_quo)
 
 ## How it went
 
