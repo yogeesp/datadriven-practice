@@ -1,8 +1,8 @@
-# Total Cost by Category
+# The Price of Clouds
 
-*Total spend per category.*
+*The cloud bill is naming names*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/total_cost_by_category)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_clouds)
 
 ## How it went
 
