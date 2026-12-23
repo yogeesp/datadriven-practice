@@ -1,8 +1,8 @@
-# Value Count
+# Dead Ringers
 
-*How many of each? Count them.*
+*There could be more of him*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/value_count)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/dead_ringers)
 
 ## How it went
 
