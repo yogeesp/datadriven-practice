@@ -205,7 +205,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-08-26 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-08-26 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-08-26 |
-| [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-08-26 |
+| [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-08-26 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-08-26 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-08-26 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-26 |

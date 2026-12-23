@@ -1,8 +1,8 @@
-# Lowest Average Price Category
+# The Bargain Aisle
 
-*The cheapest category. Not necessarily the worst.*
+*Rock bottom is opening a store*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/lowest_average_price_category)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_bargain_aisle)
 
 ## How it went
 
