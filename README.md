@@ -290,7 +290,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-05-15 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-05-14 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |
-| [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-05-12 |
+| [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-05-12 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-05-10 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-04-29 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-04-29 |

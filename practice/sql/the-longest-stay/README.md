@@ -1,8 +1,8 @@
-# Session Overview
+# The Longest Stay
 
-*Full engagement picture, even for the ones who never showed up.*
+*Expect questions about your longest visit*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/session_overview)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_longest_stay)
 
 ## How it went
 
