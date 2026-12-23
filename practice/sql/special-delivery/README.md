@@ -1,8 +1,8 @@
-# Character Position in Endpoint
+# Special Delivery
 
-*URL patterns, character by character.*
+*Not every API call wants something*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/character_position_in_endpoint)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/special_delivery)
 
 ## How it went
 

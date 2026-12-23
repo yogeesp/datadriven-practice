@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-08-26 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-26 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-08-26 |
-| [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-08-26 |
+| [Special Delivery](./practice/sql/special-delivery) | SQL | Medium | 2026-08-26 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-08-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-25 |
