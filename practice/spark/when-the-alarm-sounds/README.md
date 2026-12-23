@@ -1,8 +1,8 @@
-# Non-Bot Acknowledged Alerts
+# When the Alarm Sounds
 
-*Human-acknowledged alerts only.*
+*Alice wasn't the one who answered*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/non_bot_acknowledged_alerts)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/when_the_alarm_sounds)
 
 ## How it went
 

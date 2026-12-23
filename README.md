@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-10-13 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
-| [Non-Bot Acknowledged Alerts](./practice/spark/non-bot-acknowledged-alerts) | Spark | Medium | 2026-10-03 |
+| [When the Alarm Sounds](./practice/spark/when-the-alarm-sounds) | Spark | Medium | 2026-10-03 |
 | [When the Alarm Sounds](./practice/sql/when-the-alarm-sounds) | SQL | Medium | 2026-10-03 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-02 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-30 |
