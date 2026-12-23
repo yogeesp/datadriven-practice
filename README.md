@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
-| [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-10-20 |
+| [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-10-19 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-10-19 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-10-19 |

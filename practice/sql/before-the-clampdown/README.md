@@ -1,8 +1,8 @@
-# Top Percentile API Tokens
+# Before the Clampdown
 
-*The most suspicious tokens.*
+*Security came for the busiest tokens*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_percentile_api_tokens)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/before_the_clampdown)
 
 ## How it went
 
