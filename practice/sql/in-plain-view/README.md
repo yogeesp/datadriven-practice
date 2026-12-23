@@ -1,8 +1,8 @@
-# Views by Content Type
+# In Plain View
 
-*Count content views broken down by content type*
+*Even podcasts get counted as views*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/views_by_content_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/in_plain_view)
 
 ## How it went
 

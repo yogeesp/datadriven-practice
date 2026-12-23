@@ -213,7 +213,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-08-26 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-08-26 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-26 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-08-26 |
+| [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-08-26 |
 | [Character Position in Endpoint](./practice/sql/character-position-in-endpoint) | SQL | Medium | 2026-08-26 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-08-26 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-08-25 |
