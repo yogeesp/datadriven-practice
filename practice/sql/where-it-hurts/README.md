@@ -1,8 +1,8 @@
-# Top Regions by Critical Alerts
+# Where It Hurts
 
-*Which regions have the highest volume of critical alerts*
+*One alarm can blame several regions*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/top_regions_by_critical_alerts)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/where_it_hurts)
 
 ## How it went
 
