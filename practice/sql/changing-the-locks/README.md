@@ -1,8 +1,8 @@
-# The Token Census
+# Changing the Locks
 
-*How many tokens are out there?*
+*Every key from 2026 must go*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_token_census)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/changing_the_locks)
 
 ## How it went
 
