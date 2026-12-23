@@ -1,8 +1,8 @@
-# Spending by Account Status
+# Friends in Low Standing
 
-*Most of the room never bought a thing. They still count.*
+*Our best customers might be banned*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/spending_by_account_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/friends_in_low_standing)
 
 ## How it went
 

@@ -169,7 +169,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-09-02 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-08-31 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-08-31 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-08-30 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-08-30 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-08-30 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-08-30 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-08-30 |
