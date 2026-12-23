@@ -207,7 +207,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-08-26 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-08-26 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-08-26 |
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-08-26 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-08-26 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-08-26 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-08-26 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-08-26 |
