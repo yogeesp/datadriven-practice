@@ -1,8 +1,8 @@
-# Average Watch Time by Format
+# Still Watching
 
-*Which content format keeps viewers watching the longest*
+*Your attention span plays favorites*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_watch_time_by_format)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/still_watching)
 
 ## How it went
 
