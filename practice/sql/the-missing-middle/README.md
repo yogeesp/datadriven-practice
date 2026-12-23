@@ -1,8 +1,8 @@
-# Transaction Source Features
+# The Missing Middle
 
-*One pipeline reviewed them. What did it see?*
+*Your visits left no average behind*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/transaction_source_features)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_missing_middle)
 
 ## How it went
 
