@@ -1,8 +1,8 @@
-# Memory-Heavy Pods
+# The Middleweights
 
-*Memory-hungry workloads.*
+*Memory hogs are free to go*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/memory_heavy_pods)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_middleweights)
 
 ## How it went
 

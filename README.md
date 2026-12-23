@@ -201,7 +201,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-08-29 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-27 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-08-26 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-08-26 |
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-08-26 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-08-26 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-08-26 |
