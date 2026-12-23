@@ -1,6 +1,6 @@
 # The Loudest Signals
 
-*Only the extremes make the list.*
+*Old news goes quiet.*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
 
