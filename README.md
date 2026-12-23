@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-08-22 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-08-22 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-08-22 |
-| [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-08-22 |
+| [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-08-22 |
 | [The Overwritten Hour](./practice/python/the-overwritten-hour) | Python | Easy | 2026-08-20 |
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-19 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-08-18 |

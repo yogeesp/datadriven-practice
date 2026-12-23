@@ -1,8 +1,8 @@
-# The Publishing Audit
+# Publish and Be Judged
 
-*Published years ago. Still generating views?*
+*2026 has some explaining to do*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_publishing_audit)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/publish_and_be_judged)
 
 ## How it went
 
