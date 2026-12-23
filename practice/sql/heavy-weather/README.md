@@ -1,8 +1,8 @@
-# Peak Spending Month
+# Heavy Weather
 
-*One month, the bill was unforgettable.*
+*One month the cloud got greedy*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/peak_spending_month)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/heavy_weather)
 
 ## How it went
 
