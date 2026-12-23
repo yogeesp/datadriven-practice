@@ -1,8 +1,8 @@
-# Trim Endpoints Right
+# Identical Strangers
 
-*Trailing whitespace. Clean it up.*
+*Blank spaces gave this endpoint twins*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/trim_endpoints_right)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/identical_strangers)
 
 ## How it went
 
