@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-09-26 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-09-26 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-26 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-26 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-09-26 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-09-26 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-09-26 |

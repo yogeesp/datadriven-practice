@@ -1,8 +1,8 @@
-# Alert Hotspots by Service and Severity
+# The Loudest Service
 
-*Some services and severities light up more than others.*
+*One service is ruining everyone's sleep*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/alert_hotspots_by_service_and_severity)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_service)
 
 ## How it went
 
