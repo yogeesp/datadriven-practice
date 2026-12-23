@@ -1,8 +1,8 @@
-# Daily Session and User Counts
+# Crowd Size
 
-*Sessions and users, day by day.*
+*Half the crowd is one guy*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/daily_session_and_user_counts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/crowd_size)
 
 ## How it went
 
