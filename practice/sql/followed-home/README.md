@@ -1,8 +1,8 @@
-# Peak Retargeting Revenue Month
+# Followed Home
 
-*Retargeting revenue. The peak month.*
+*There's a season for stalking shoppers*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_retargeting_revenue_month)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/followed_home)
 
 ## How it went
 

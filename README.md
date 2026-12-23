@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
 | [Counted Once, Remembered Forever](./practice/pipeline_architecture/counted-once-remembered-forever) | Pipeline Architecture | Easy | 2026-12-12 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
-| [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-12-11 |
+| [Followed Home](./practice/sql/followed-home) | SQL | Hard | 2026-12-11 |
 | [The Pecking Order](./practice/spark/the-pecking-order) | Spark | Hard | 2026-11-18 |
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
