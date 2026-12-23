@@ -1,8 +1,8 @@
-# The Budget Line
+# A Cloud Divided
 
-*Some rows are over. Some are under. Label every one.*
+*Our budgets disagree about this bill*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_budget_line)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/a_cloud_divided)
 
 ## How it went
 
