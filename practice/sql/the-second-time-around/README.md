@@ -1,8 +1,8 @@
-# Second Purchase
+# The Second Time Around
 
-*The first buy is curiosity. The second is commitment.*
+*Anyone can buy something once*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/second_purchase)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_second_time_around)
 
 ## How it went
 
