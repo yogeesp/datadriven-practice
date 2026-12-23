@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-09-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-09-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-11 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-09-11 |
+| [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-09-11 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-09-11 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-11 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-09-11 |

@@ -1,8 +1,8 @@
-# Device Mix
+# Three of a Kind
 
-*The device breakdown before the redesign.*
+*Your phone is not popular enough*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/device_mix)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/three_of_a_kind)
 
 ## How it went
 
