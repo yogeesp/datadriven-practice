@@ -303,7 +303,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-04-22 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-04-22 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-04-22 |
-| [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-04-22 |
+| [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-04-22 |
 | [Sanitize Field](./practice/python/sanitize-field) | Python | Easy | 2026-04-21 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-04-21 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-04-21 |

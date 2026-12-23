@@ -1,8 +1,8 @@
-# Clean Cache CDN Edges
+# Page Not Found
 
-*Cached, clean, error-free edges.*
+*It only takes one bad request*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/clean_cache_cdn_edges)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/page_not_found)
 
 ## How it went
 
