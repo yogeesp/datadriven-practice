@@ -195,7 +195,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Nth Highest Salary Per Department](./practice/sql/nth-highest-salary-per-department) | SQL | Medium | 2026-08-29 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-08-29 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-08-29 |
-| [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-08-29 |
+| [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-08-29 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-08-29 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-08-29 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-08-29 |

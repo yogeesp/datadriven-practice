@@ -1,8 +1,8 @@
-# High-Spend 2025 Campaigns
+# Paid Attention
 
-*Big-budget campaigns from last year.*
+*Broke ads never learn who watched*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_spend_year_1_campaigns)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/paid_attention)
 
 ## How it went
 
