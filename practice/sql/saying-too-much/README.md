@@ -1,8 +1,8 @@
-# Long Messages
+# Saying Too Much
 
-*Some commit messages tell a novel.*
+*The commit message has a plot*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/long_messages)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/saying_too_much)
 
 ## How it went
 

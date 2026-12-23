@@ -210,7 +210,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-08-26 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-08-26 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-08-26 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-08-26 |
+| [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-08-26 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-08-26 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-08-26 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-08-26 |
