@@ -1,8 +1,8 @@
-# Above Average Interactions
+# Can't Stay Away
 
-*The average user is boring. Who is above?*
+*They only closed the app to reopen it*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_average_interactions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/can_t_stay_away)
 
 ## How it went
 
