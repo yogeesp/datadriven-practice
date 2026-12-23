@@ -228,7 +228,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-08-24 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-08-23 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-08-23 |
-| [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-08-23 |
+| [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-08-23 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-08-23 |
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-08-23 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-08-23 |
