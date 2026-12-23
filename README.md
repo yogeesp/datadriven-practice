@@ -177,7 +177,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-08-30 |
 | [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-08-30 |
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-08-30 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-30 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-08-30 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-30 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-08-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-08-30 |

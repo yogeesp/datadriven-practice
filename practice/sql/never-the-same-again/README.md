@@ -1,8 +1,8 @@
-# First Migration Record
+# Never the Same Again
 
-*The very first migration. Where it all began.*
+*Something got to every database first*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_migration_record)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/never_the_same_again)
 
 ## How it went
 
