@@ -1,8 +1,8 @@
-# Category Sales Summary
+# While Supplies Last
 
-*Category by category. How did they do?*
+*Sold out means left out*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/category_sales_summary)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/while_supplies_last)
 
 ## How it went
 
