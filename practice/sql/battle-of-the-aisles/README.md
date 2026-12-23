@@ -1,8 +1,8 @@
-# The Standings
+# Battle of the Aisles
 
-*Every category earns its place on the board. Find where each one lands.*
+*The biggest earner can still lose*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_standings)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/battle_of_the_aisles)
 
 ## How it went
 
