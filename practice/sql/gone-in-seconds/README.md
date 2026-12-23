@@ -1,8 +1,8 @@
-# Suspected Bot Sessions
+# Gone in Seconds
 
-*5 seconds or less. Probably a bot.*
+*Real people stay longer than this*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/suspected_bot_sessions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/gone_in_seconds)
 
 ## How it went
 
