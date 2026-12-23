@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-11-09 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-11-09 |
-| [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-11-08 |
+| [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |

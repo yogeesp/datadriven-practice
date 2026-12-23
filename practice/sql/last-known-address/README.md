@@ -1,8 +1,8 @@
-# Email Census
+# Last Known Address
 
-*The reachability split.*
+*Not everyone we miss has email*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/email_census)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/last_known_address)
 
 ## How it went
 
