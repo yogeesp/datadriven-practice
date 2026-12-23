@@ -1,8 +1,8 @@
-# Big Spenders
+# The Inner Circle
 
-*The whale list.*
+*Your thirteenth purchase gets you noticed*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/big_spenders)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_inner_circle)
 
 ## How it went
 
