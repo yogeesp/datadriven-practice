@@ -1,8 +1,8 @@
-# The Engagement Gap
+# The Ghost Majority
 
-*Two kinds of gone. One still stirs more.*
+*Suspended accounts keep having big days*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_engagement_gap)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_ghost_majority)
 
 ## How it went
 

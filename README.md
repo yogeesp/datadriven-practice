@@ -224,7 +224,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-08-25 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-08-25 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
-| [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-08-25 |
+| [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-08-25 |
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-08-24 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-08-23 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-08-23 |
