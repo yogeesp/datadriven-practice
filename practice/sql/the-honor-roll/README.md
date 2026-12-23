@@ -1,8 +1,8 @@
-# Busy Authors
+# The Honor Roll
 
-*Some developers spread their commits everywhere.*
+*Explain your code or lose credit*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/busy_authors)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_honor_roll)
 
 ## How it went
 
