@@ -1,8 +1,8 @@
-# Alert Severity
+# Nothing in Between
 
-*When the alarms go off, who screams loudest?*
+*Message 43 came right after 41*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/alert_severity)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/nothing_in_between)
 
 ## How it went
 
