@@ -1,8 +1,8 @@
-# Last Five Batch Jobs
+# After the Deploy
 
-*The last 5. A quick tail check.*
+*5 jobs must answer for it*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/last_five_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/after_the_deploy)
 
 ## How it went
 

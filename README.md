@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-08-30 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-08-30 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-08-30 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-08-30 |
+| [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-08-30 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-08-30 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-08-30 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-08-30 |
