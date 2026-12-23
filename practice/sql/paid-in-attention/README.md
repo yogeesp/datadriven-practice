@@ -1,8 +1,8 @@
-# Average Compensation by Department and Status
+# Paid in Attention
 
-*Average compensation. Department by department.*
+*Just looking was never free*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_compensation_by_department_and_status)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/paid_in_attention)
 
 ## How it went
 
