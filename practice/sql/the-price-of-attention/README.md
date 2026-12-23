@@ -1,8 +1,8 @@
-# Campaign Revenue Totals
+# The Price of Attention
 
-*Every campaign has a price tag. Total them up.*
+*Your eyeballs made some campaign rich*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/campaign_revenue_totals)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_price_of_attention)
 
 ## How it went
 
