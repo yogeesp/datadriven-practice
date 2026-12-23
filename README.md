@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-12 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-09-12 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-09-12 |
-| [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-09-12 |
+| [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-12 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-09-12 |
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-09-12 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-09-12 |

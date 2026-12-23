@@ -1,8 +1,8 @@
-# Above Average
+# Above the Rest
 
-*Products beating the catalog average.*
+*Cheap products need not apply*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_average)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_the_rest)
 
 ## How it went
 
