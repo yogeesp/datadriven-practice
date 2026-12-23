@@ -1,8 +1,8 @@
-# The Type Sorter
+# Passing for a Number
 
-*A mixed list is hiding its numbers - extract them.*
+*That 42 is secretly text*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_type_sorter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/passing_for_a_number)
 
 ## How it went
 

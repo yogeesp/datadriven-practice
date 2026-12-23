@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-11-11 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
-| [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-11-09 |
+| [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-11-09 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-11-09 |
 | [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
