@@ -1,8 +1,8 @@
-# Power Users by Session Activity
+# Down the Rabbit Hole
 
-*More sessions. More time. The power users.*
+*20 pages was just the warmup*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/power_users_by_session_activity)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/down_the_rabbit_hole)
 
 ## How it went
 
