@@ -1,8 +1,8 @@
-# All Infra Regions
+# Rehearsal for Disaster
 
-*The infrastructure spans the globe. Map it.*
+*Our servers could be anywhere*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/all_infra_regions)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/rehearsal_for_disaster)
 
 ## How it went
 
