@@ -1,8 +1,8 @@
-# Nth Highest Salary Per Department
+# Just Below the Top
 
-*Third place in every department.*
+*Payroll found our bronze medalists*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/nth_highest_salary_per_department)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/just_below_the_top)
 
 ## How it went
 
