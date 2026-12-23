@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-12-17 |
-| [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-17 |
+| [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-17 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |

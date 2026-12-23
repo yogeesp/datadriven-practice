@@ -1,8 +1,8 @@
-# The Field Counter
+# Strangers at the Door
 
-*Some fields speak louder than others.*
+*No log enters the warehouse uncounted*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_field_counter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/strangers_at_the_door)
 
 ## How it went
 
