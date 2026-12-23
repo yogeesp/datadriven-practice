@@ -1,8 +1,8 @@
-# Price Rank
+# Expensive Neighbors
 
-*In every category, someone charges the most. Who's on top?*
+*Discounts will cost you your place*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/price_rank)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/expensive_neighbors)
 
 ## How it went
 
