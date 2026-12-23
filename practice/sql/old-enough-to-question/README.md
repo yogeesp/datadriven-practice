@@ -1,8 +1,8 @@
-# The Tiebreaker
+# Old Enough to Question
 
-*One column wasn't enough. The second column settles it.*
+*Hiding your age only buys time*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_tiebreaker)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/old_enough_to_question)
 
 ## How it went
 
