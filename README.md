@@ -298,7 +298,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-04-28 |
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-04-28 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-04-28 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-04-22 |
+| [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-04-22 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-04-22 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-04-22 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-04-22 |

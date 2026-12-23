@@ -1,8 +1,8 @@
-# Active Campaigns
+# Seen Enough
 
-*Which campaigns are earning their keep?*
+*Hardly anyone saw the perfect ad*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/active_campaigns)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/seen_enough)
 
 ## How it went
 
