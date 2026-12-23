@@ -1,8 +1,8 @@
-# Total Engineering Cost Allocation
+# The Whole Tab
 
-*Engineering's total allocated budget.*
+*Four teams left engineering the bill*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/total_engineering_cost_allocation)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_whole_tab)
 
 ## How it went
 
