@@ -1,8 +1,8 @@
-# Disabled Feature Flags
+# Dead Switches
 
-*Disabled flags. Still worth auditing.*
+*Anything switched off could be next*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/disabled_feature_flags)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/dead_switches)
 
 ## How it went
 

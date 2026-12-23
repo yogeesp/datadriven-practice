@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-30 |
 | [The Ones Who Finish](./practice/sql/the-ones-who-finish) | SQL | Hard | 2026-09-30 |
 | [Total Cost by Category](./practice/spark/total-cost-by-category) | Spark | Easy | 2026-09-29 |
-| [Disabled Feature Flags](./practice/spark/disabled-feature-flags) | Spark | Easy | 2026-09-28 |
+| [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-09-28 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-28 |
 | [Even-ID June Signups](./practice/spark/even-id-june-signups) | Spark | Medium | 2026-09-27 |
 | [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-09-26 |
