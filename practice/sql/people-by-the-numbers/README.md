@@ -1,8 +1,8 @@
-# Top Metric Values
+# People by the Numbers
 
-*The 5 highest numbers. No duplicates.*
+*HR keeps score when you quit*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_metric_values)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/people_by_the_numbers)
 
 ## How it went
 

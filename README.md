@@ -179,7 +179,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-08-30 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-30 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-30 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-08-30 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-08-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-08-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-08-30 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-08-30 |
