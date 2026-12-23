@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-09-26 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-09-26 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-09-26 |
-| [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-09-26 |
+| [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-09-26 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-09-26 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-09-26 |

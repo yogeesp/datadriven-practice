@@ -1,8 +1,8 @@
-# High Price Products
+# The Top Shelf
 
-*Everything above 100.*
+*A hundred bucks buys nothing here*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/high_price_products)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_top_shelf)
 
 ## How it went
 
