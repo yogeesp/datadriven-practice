@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 |---|---|---|---|
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
-| [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-12-17 |
+| [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-12-17 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-17 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |

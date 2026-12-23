@@ -1,8 +1,8 @@
-# Peak Hour Power Callers
+# The Three O'Clock Callers
 
-*One hour. The phone lines exploded.*
+*We know when but not who*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/peak_hour_power_callers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_three_o_clock_callers)
 
 ## How it went
 
