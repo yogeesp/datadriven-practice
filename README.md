@@ -151,7 +151,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-09-11 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-11 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-09-11 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-09-11 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-11 |
 | [Total Hours Between Consecutive Events](./practice/sql/total-hours-between-consecutive-events) | SQL | Hard | 2026-09-11 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-09-11 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-09-10 |

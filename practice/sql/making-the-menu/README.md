@@ -1,8 +1,8 @@
-# Distinct Product Categories
+# Making the Menu
 
-*A quick category inventory.*
+*The whole store has to fit*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/distinct_product_categories)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/making_the_menu)
 
 ## How it went
 
