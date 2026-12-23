@@ -1,8 +1,8 @@
-# User Session Roster
+# Signs of Life
 
-*Every user paired with their sessions, even users who never logged in*
+*Support remembers the account you forgot*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/user_session_roster)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/signs_of_life)
 
 ## How it went
 
