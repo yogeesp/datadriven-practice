@@ -1,8 +1,8 @@
-# Active Users With April Transactions
+# In Good Standing
 
-*Active accounts that also opened their wallets. How many?*
+*A good customer can buy nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/active_users_with_april_transactions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/in_good_standing)
 
 ## How it went
 
