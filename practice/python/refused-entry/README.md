@@ -1,8 +1,8 @@
-# Schema Checker
+# Refused Entry
 
-*The schema says one thing. The data says another.*
+*This record forgot a few keys*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/schema_checker)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/refused_entry)
 
 ## How it went
 
