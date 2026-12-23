@@ -305,7 +305,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-04-22 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-04-22 |
 | [Sanitize Field](./practice/python/sanitize-field) | Python | Easy | 2026-04-21 |
-| [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-04-21 |
+| [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-04-21 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-04-21 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-04-21 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-04-21 |

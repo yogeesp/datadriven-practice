@@ -1,8 +1,8 @@
-# Even Filter
+# Half the Work
 
-*Only the even ones survive.*
+*Odd records are someone else's problem*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/even_filter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/half_the_work)
 
 ## How it went
 
