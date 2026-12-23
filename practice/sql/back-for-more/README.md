@@ -1,8 +1,8 @@
-# Power Users
+# Back for More
 
-*Engagement separates tourists from regulars.*
+*This app calls its biggest fans*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/power_users)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/back_for_more)
 
 ## How it went
 
