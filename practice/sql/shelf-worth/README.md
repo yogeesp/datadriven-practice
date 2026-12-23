@@ -1,8 +1,8 @@
-# Normalization Tradeoffs in Practice
+# Shelf Worth
 
-*Clean data or fast queries? You can't always have both.*
+*The receipts never mention the aisle*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/normalization_tradeoffs_in_practice)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/shelf_worth)
 
 ## How it went
 
