@@ -1,8 +1,8 @@
-# 10 Lowest Uptime Services
+# Rock Bottom
 
-*Ten services at the bottom of the reliability chart.*
+*Every service has a worst day*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/10_lowest_uptime_services)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/rock_bottom)
 
 ## How it went
 
