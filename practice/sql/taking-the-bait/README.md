@@ -1,8 +1,8 @@
-# Clicked Ad Impressions
+# Taking the Bait
 
-*They saw the ad. They clicked.*
+*Someone out there clicks on ads*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/clicked_ad_impressions)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/taking_the_bait)
 
 ## How it went
 
