@@ -1,8 +1,8 @@
-# Three Lowest Distinct Cloud Cost Amounts
+# Less Than Nothing
 
-*The three cheapest bills on record.*
+*Sometimes the cloud bill pays you*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/three_lowest_distinct_cloud_cost_amounts)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/less_than_nothing)
 
 ## How it went
 
