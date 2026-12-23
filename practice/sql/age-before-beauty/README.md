@@ -1,8 +1,8 @@
-# User Age Ranking
+# Age Before Beauty
 
-*Age brackets, stacked from top to bottom.*
+*The youngest will not be last*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/user_age_ranking)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/age_before_beauty)
 
 ## How it went
 
