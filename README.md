@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
-| [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
+| [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-02 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
