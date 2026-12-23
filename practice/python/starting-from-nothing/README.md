@@ -1,8 +1,8 @@
-# The Running Total
+# Starting From Nothing
 
-*Each position holds the sum of everything before it.*
+*Yesterday is still in your balance*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_running_total)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/starting_from_nothing)
 
 ## How it went
 
