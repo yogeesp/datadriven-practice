@@ -1,8 +1,8 @@
-# Engagement by Content Type
+# The Long and the Short
 
-*Some content types get all the attention.*
+*Something is hogging the streaming catalog*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/engagement_by_content_type)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_long_and_the_short)
 
 ## How it went
 
