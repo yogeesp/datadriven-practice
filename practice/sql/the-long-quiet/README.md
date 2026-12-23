@@ -1,8 +1,8 @@
-# Total Hours Between Consecutive Events
+# The Long Quiet
 
-*Hours between state changes.*
+*Nobody clicked that for a month*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/total_hours_between_consecutive_events)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_long_quiet)
 
 ## How it went
 

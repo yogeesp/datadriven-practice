@@ -152,7 +152,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-11 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-09-11 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-11 |
-| [Total Hours Between Consecutive Events](./practice/sql/total-hours-between-consecutive-events) | SQL | Hard | 2026-09-11 |
+| [The Long Quiet](./practice/sql/the-long-quiet) | SQL | Hard | 2026-09-11 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-09-11 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-09-10 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-09-08 |
