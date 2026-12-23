@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-02 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
-| [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
+| [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
