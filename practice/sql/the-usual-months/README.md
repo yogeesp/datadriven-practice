@@ -1,8 +1,8 @@
-# Events by Month Across Years
+# The Usual Months
 
-*Month by month, year by year. The pattern emerges.*
+*A busy July could be luck*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/events_by_month_across_years)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_usual_months)
 
 ## How it went
 
