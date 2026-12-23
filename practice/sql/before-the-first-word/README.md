@@ -1,8 +1,8 @@
-# Trim Search Terms Left
+# Before the First Word
 
-*Leading whitespace. Clean it up.*
+*People searched for nothing first*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/trim_search_terms_left)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_first_word)
 
 ## How it went
 
