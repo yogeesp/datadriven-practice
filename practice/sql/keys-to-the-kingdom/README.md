@@ -1,8 +1,8 @@
-# Users With Admin Tokens
+# Keys to the Kingdom
 
-*Admin tokens. Who holds them?*
+*Nobody remembers making you an admin*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_with_admin_tokens)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/keys_to_the_kingdom)
 
 ## How it went
 
