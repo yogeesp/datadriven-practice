@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
-| [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-10-19 |
+| [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-10-19 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-10-19 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-10-19 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-17 |
