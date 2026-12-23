@@ -1,8 +1,8 @@
-# Content Types by Creator
+# Pilot Season
 
-*One creator. What did they make?*
+*Creator number 300 misses the cut*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/content_types_by_creator)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/pilot_season)
 
 ## How it went
 
