@@ -1,8 +1,8 @@
-# Users With Purchase Events
+# Proof of Purchase
 
-*At least one purchase. That changes everything.*
+*You only had to buy once*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/users_with_purchase_events)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/proof_of_purchase)
 
 ## How it went
 
