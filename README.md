@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Counted Once, Remembered Forever](./practice/pipeline_architecture/counted-once-remembered-forever) | Pipeline Architecture | Easy | 2026-12-12 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-12-11 |
-| [Metric Range by Department](./practice/spark/metric-range-by-department) | Spark | Hard | 2026-11-18 |
+| [The Pecking Order](./practice/spark/the-pecking-order) | Spark | Hard | 2026-11-18 |
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
