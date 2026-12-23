@@ -1,8 +1,8 @@
-# Mobile Event Counts
+# All Thumbs
 
-*Mobile engagement, device by device.*
+*These clicks never touched a mouse*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/mobile_event_counts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/all_thumbs)
 
 ## How it went
 

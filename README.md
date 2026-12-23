@@ -220,7 +220,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-08-25 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-25 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-25 |
-| [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-08-25 |
+| [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-08-25 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-08-25 |
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-08-25 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
