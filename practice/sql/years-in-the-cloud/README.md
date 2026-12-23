@@ -1,8 +1,8 @@
-# Annual Cloud Spend Summary
+# Years in the Cloud
 
-*A year of cloud bills. Add it all up.*
+*Finance just opened every cloud bill*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/annual_cloud_spend_summary)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/years_in_the_cloud)
 
 ## How it went
 
