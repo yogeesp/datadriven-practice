@@ -1,8 +1,8 @@
-# Even-ID June Signups
+# Always in June
 
-*Odd IDs, even IDs. The filter is precise.*
+*The mailing list remembered our anniversary*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/even_id_june_signups)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/always_in_june)
 
 ## How it went
 
