@@ -183,7 +183,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-08-30 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Medium | 2026-08-30 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-08-30 |
-| [Sort Descending](./practice/python/sort-descending) | Python | Easy | 2026-08-29 |
+| [Downhill From Here](./practice/python/downhill-from-here) | Python | Easy | 2026-08-29 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-08-29 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-08-29 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-08-29 |

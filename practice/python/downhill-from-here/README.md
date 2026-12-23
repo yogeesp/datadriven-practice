@@ -1,8 +1,8 @@
-# Sort Descending
+# Downhill From Here
 
-*Biggest first. No exceptions.*
+*The biggest number cut in line*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/sort_descending)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/downhill_from_here)
 
 ## How it went
 
