@@ -1,8 +1,8 @@
-# Deploy Count by Service
+# Never Quite Finished
 
-*Some services deploy constantly. Others barely at all.*
+*Guess which service just shipped again*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/deploy_count_by_service)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/never_quite_finished)
 
 ## How it went
 

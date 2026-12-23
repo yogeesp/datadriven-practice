@@ -96,7 +96,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-09-26 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-09-26 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-09-26 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-09-26 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-26 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-26 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-09-26 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-09-25 |
