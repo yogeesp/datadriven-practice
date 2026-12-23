@@ -1,8 +1,8 @@
-# Auth Endpoint Callers
+# Comings and Goings
 
-*Every door into the system has a name on it. The audit wants every name.*
+*Security saw you log out*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/auth_endpoint_callers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/comings_and_goings)
 
 ## How it went
 
