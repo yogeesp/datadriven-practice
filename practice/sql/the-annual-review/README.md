@@ -1,8 +1,8 @@
-# Metric Trend by Department
+# The Annual Review
 
-*How each team's numbers moved, year over year.*
+*HR can forgive one bad quarter*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/metric_trend_by_department)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_annual_review)
 
 ## How it went
 

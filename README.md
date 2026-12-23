@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-09-14 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-09-13 |
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-09-12 |
-| [Metric Trend by Department](./practice/sql/metric-trend-by-department) | SQL | Easy | 2026-09-12 |
+| [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-09-12 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Hard | 2026-09-12 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-09-12 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-12 |
