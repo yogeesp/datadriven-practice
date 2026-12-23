@@ -1,8 +1,8 @@
-# Health Checks per Service
+# House Calls
 
-*Some services get checked constantly.*
+*Doctors keep visiting the same server*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/health_checks_per_service)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/house_calls)
 
 ## How it went
 
