@@ -1,8 +1,8 @@
-# Last Migration Record
+# The Last Migration
 
-*The most recent migration. Is it the last?*
+*The newest version has a past*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/last_migration_record)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_last_migration)
 
 ## How it went
 
