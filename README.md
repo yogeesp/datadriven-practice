@@ -159,7 +159,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-08 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-09-07 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-09-06 |
-| [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-09-06 |
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-09-06 |
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-06 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-09-05 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-09-04 |

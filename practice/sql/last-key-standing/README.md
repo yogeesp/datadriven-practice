@@ -1,8 +1,8 @@
-# Most Recent Token Usage
+# Last Key Standing
 
-*Each user's latest token activity.*
+*Every spare key needs an alibi*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/most_recent_token_usage)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/last_key_standing)
 
 ## How it went
 
