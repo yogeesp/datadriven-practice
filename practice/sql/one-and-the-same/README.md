@@ -1,8 +1,8 @@
-# Deployment Duration by Status
+# One and the Same
 
-*Fast deploys versus slow ones. By outcome.*
+*Bad spelling hid our slowest service*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/deployment_duration_by_status)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/one_and_the_same)
 
 ## How it went
 
