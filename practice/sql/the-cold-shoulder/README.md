@@ -1,8 +1,8 @@
-# Click-Through by Campaign
+# The Cold Shoulder
 
-*Which campaigns actually got the tap.*
+*Someone counted every ad you ignored*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/click_through_by_campaign)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_cold_shoulder)
 
 ## How it went
 
