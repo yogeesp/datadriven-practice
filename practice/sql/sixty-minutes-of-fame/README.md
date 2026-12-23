@@ -1,8 +1,8 @@
-# High-Output Creators
+# Sixty Minutes of Fame
 
-*High engagement creators.*
+*15 minutes was never enough*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_output_creators)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/sixty_minutes_of_fame)
 
 ## How it went
 
