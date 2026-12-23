@@ -1,8 +1,8 @@
-# Average Session Duration by Device
+# Hard to Put Down
 
-*Session length, device by device.*
+*You stay longer on one screen*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_session_duration_by_device)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/hard_to_put_down)
 
 ## How it went
 

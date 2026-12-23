@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-09-12 |
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-09-12 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-09-12 |
-| [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-09-12 |
+| [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-09-12 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-09-11 |
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-09-11 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-09-11 |
