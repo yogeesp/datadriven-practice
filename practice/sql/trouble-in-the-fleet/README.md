@@ -1,8 +1,8 @@
-# Server With Most Errors
+# Trouble in the Fleet
 
-*One server stands out. Not in a good way.*
+*Our worst server kept a diary*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/server_with_most_errors)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/trouble_in_the_fleet)
 
 ## How it went
 

@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-13 |
-| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
+| [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Counted Once, Remembered Forever](./practice/pipeline_architecture/counted-once-remembered-forever) | Pipeline Architecture | Easy | 2026-12-12 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Followed Home](./practice/sql/followed-home) | SQL | Hard | 2026-12-11 |
