@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-12-17 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-17 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
-| [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
+| [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |

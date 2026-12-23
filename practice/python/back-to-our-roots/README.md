@@ -1,8 +1,8 @@
-# Prefix Based Word Replacement
+# Back to Our Roots
 
-*Every word trimmed to its root.*
+*Long words rarely survive the reunion*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/prefix_based_word_replacement)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/back_to_our_roots)
 
 ## How it went
 
