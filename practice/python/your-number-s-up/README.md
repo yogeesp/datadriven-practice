@@ -1,8 +1,8 @@
-# The Tail Trimmer
+# Your Number's Up
 
-*Remove the k-th item from the back without counting forward first.*
+*The count starts behind you*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_tail_trimmer)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/your_number_s_up)
 
 ## How it went
 
