@@ -1,8 +1,8 @@
-# The Dormant Accounts
+# Long Time No See
 
-*They are still paying. They stopped showing up.*
+*You left but your account stayed*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_dormant_accounts)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/long_time_no_see)
 
 ## How it went
 
