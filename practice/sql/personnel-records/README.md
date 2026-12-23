@@ -1,8 +1,8 @@
-# Latest Metric Values
+# Personnel Records
 
-*Stale records hiding in the metrics.*
+*Even quitting has a record high*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/latest_metric_values)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/personnel_records)
 
 ## How it went
 
