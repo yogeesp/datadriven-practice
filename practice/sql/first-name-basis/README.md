@@ -1,8 +1,8 @@
-# Customer Full Name Concat
+# First Name Basis
 
-*First name, last name. Combine them.*
+*Support needs your last name too*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/customer_full_name_concat)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/first_name_basis)
 
 ## How it went
 
