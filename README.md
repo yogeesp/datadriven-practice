@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
+| [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-12-17 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-17 |

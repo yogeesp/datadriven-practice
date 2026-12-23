@@ -1,8 +1,8 @@
-# Sent From Elsewhere
+# Just Looking
 
-*How much do our electronics buyers actually browse?*
+*That's what the TV buyers said*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/sent_from_elsewhere)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/just_looking)
 
 ## How it went
 
