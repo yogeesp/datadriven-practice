@@ -1,8 +1,8 @@
-# Char Profile
+# Cast of Characters
 
-*Every character in the string tells a story.*
+*Big A denies knowing little a*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/char_profile)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/cast_of_characters)
 
 ## How it went
 

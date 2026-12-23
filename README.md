@@ -271,7 +271,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-07-24 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-07-24 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-07-23 |
-| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-07-21 |
+| [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-07-21 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-06-01 |
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-05-26 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-05-23 |
