@@ -1,8 +1,8 @@
-# Verify Commit ID Uniqueness
+# Phantom Engineers
 
-*Duplicate commit IDs. Are there any?*
+*We never hired this many engineers*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/verify_commit_id_uniqueness)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/phantom_engineers)
 
 ## How it went
 
