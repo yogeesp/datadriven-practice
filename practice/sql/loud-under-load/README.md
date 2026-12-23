@@ -1,8 +1,8 @@
-# Service Scorecard
+# Loud Under Load
 
-*Deploys vs. alerts. One row per service tells the whole story.*
+*Our hardest workers might be screaming*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/service_scorecard)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/loud_under_load)
 
 ## How it went
 
