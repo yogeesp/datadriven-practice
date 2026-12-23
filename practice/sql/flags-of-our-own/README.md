@@ -1,8 +1,8 @@
-# Platform Team Feature Flags
+# Flags of Our Own
 
-*The platform team owns a lot of flags.*
+*The cleanup crew left these up*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/platform_team_feature_flags)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/flags_of_our_own)
 
 ## How it went
 
