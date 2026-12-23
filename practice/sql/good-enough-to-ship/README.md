@@ -1,8 +1,8 @@
-# Top Performing Models
+# Good Enough to Ship
 
-*The models that actually perform.*
+*89 percent is a fail*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_performing_models)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/good_enough_to_ship)
 
 ## How it went
 
