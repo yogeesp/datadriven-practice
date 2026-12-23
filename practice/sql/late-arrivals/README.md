@@ -1,8 +1,8 @@
-# CDN-Related DNS Lookups
+# Late Arrivals
 
-*DNS lookups tied to the CDN.*
+*The website stopped to ask directions*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cdn_related_dns_lookups)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/late_arrivals)
 
 ## How it went
 

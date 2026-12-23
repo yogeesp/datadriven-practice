@@ -175,7 +175,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-08-30 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-08-30 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-08-30 |
-| [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-08-30 |
+| [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-08-30 |
 | [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-08-30 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-08-30 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-08-30 |
