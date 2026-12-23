@@ -1,8 +1,8 @@
-# Metric Range by Department
+# The Pecking Order
 
-*Where each team's numbers sit, low to high.*
+*Some department has to come last*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/metric_range_by_department)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_pecking_order)
 
 ## How it went
 
