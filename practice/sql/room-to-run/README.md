@@ -1,8 +1,8 @@
-# Top 10 Batch Jobs
+# Room to Run
 
-*Volume is earned run by run. Find the jobs that carried the most.*
+*Heavy lifting earns a private server*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_10_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/room_to_run)
 
 ## How it went
 

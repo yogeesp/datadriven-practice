@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
-| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
+| [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-13 |
 | [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
