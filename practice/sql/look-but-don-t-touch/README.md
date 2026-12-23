@@ -1,8 +1,8 @@
-# Tokens With Non-Read Scope Prefix
+# Look But Don't Touch
 
-*Tokens that don't start with 'read'.*
+*Some read only accounts can write*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/tokens_with_non_read_scope_prefix)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/look_but_don_t_touch)
 
 ## How it went
 
