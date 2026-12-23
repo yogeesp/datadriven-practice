@@ -1,8 +1,8 @@
-# Rating Tiers
+# Pecking Order on the Shelf
 
-*No gaps, no skips. Ratings stacked tight within each category.*
+*4 stars can still finish last*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/rating_tiers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/pecking_order_on_the_shelf)
 
 ## How it went
 
