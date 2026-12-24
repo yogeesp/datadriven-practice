@@ -1,8 +1,8 @@
-# Keyword-Based User Search
+# Accessories Not Included
 
-*The search terms reveal intent.*
+*Mouse mats won't get you in*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/keyword_based_user_search)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/accessories_not_included)
 
 ## How it went
 

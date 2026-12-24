@@ -225,7 +225,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Repeat Offenders](./practice/python/the-repeat-offenders) | Python | Easy | 2026-08-25 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-08-25 |
 | [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-08-25 |
-| [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-08-24 |
+| [Accessories Not Included](./practice/sql/accessories-not-included) | SQL | Medium | 2026-08-24 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-08-23 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-08-23 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-08-23 |
