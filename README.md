@@ -296,7 +296,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-04-29 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-04-28 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-04-28 |
-| [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-04-28 |
+| [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-04-28 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-04-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-04-22 |
 | [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-04-22 |
