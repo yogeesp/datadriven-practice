@@ -255,7 +255,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-08-12 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-08-12 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-08-12 |
-| [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-08-12 |
+| [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-08-12 |
 | [Where It Hurts](./practice/sql/where-it-hurts) | SQL | Hard | 2026-08-11 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-08-11 |
 | [Return on Patience](./practice/sql/return-on-patience) | SQL | Easy | 2026-08-11 |
