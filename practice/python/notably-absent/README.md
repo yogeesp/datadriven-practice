@@ -1,8 +1,8 @@
-# The Missing Number
+# Notably Absent
 
-*Something is missing from the sequence.*
+*Somebody counted and left out seven*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_missing_number)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/notably_absent)
 
 ## How it went
 

@@ -115,7 +115,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-09-23 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-23 |
-| [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-09-23 |
+| [Notably Absent](./practice/python/notably-absent) | Python | Hard | 2026-09-23 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-09-23 |
 | [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-09-21 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-09-21 |
