@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Dead Switches](./practice/spark/dead-switches) | Spark | Easy | 2026-09-28 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-28 |
 | [Always in June](./practice/spark/always-in-june) | Spark | Medium | 2026-09-27 |
-| [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-09-26 |
+| [The Namesakes](./practice/spark/the-namesakes) | Spark | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-09-26 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-09-26 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-26 |
