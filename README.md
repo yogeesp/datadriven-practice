@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-18 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
 | [The Floor Price](./practice/spark/the-floor-price) | Spark | Medium | 2026-11-13 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-13 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-11-11 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-11-10 |
