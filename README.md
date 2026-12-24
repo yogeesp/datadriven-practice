@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-09-12 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-09-12 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-09-12 |
-| [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-09-11 |
+| [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-09-11 |
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-09-11 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-09-11 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-09-11 |

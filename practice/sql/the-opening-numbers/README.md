@@ -1,8 +1,8 @@
-# Transaction Overview
+# The Opening Numbers
 
-*The executive snapshot. Users, products, revenue.*
+*10 orders could be one customer*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/transaction_overview)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_opening_numbers)
 
 ## How it went
 
