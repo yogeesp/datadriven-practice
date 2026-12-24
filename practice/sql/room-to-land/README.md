@@ -1,8 +1,8 @@
-# Deploy Cadence
+# Room to Land
 
-*Which environments ship the most?*
+*Staging can't take many more releases*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/deploy_cadence)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/room_to_land)
 
 ## How it went
 
