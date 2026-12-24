@@ -1,8 +1,8 @@
-# Average Search Endpoint Latency
+# Still Searching
 
-*One endpoint. Average speed.*
+*Somebody has been timing your searches*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_search_endpoint_latency)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/still_searching)
 
 ## How it went
 

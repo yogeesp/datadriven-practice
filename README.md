@@ -93,7 +93,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-09-26 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-09-26 |
-| [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-09-26 |
+| [Still Searching](./practice/sql/still-searching) | SQL | Easy | 2026-09-26 |
 | [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-09-26 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-09-26 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-26 |
