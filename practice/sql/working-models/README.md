@@ -1,8 +1,8 @@
-# The Apprentices Still in the Forge
+# Working Models
 
-*A model is not a model until it stops learning and starts earning.*
+*Brilliant but unemployed doesn't count*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_apprentices_still_in_the_forge)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/working_models)
 
 ## How it went
 

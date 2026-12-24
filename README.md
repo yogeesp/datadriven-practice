@@ -143,7 +143,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-09-11 |
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-09-11 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-09-11 |
-| [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-09-11 |
+| [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-09-11 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-09-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-09-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-11 |
