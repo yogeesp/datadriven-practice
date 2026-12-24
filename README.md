@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-16 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-14 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-14 |
-| [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-10-14 |
+| [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-10-14 |
 | [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-10-14 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-10-14 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-10-14 |

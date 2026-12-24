@@ -1,8 +1,8 @@
-# Transaction Timeline
+# A Lifetime of Shopping
 
-*First purchase to last. The full spending arc.*
+*You only came for one thing*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/transaction_timeline)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/a_lifetime_of_shopping)
 
 ## How it went
 
