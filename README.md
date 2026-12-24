@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-10-14 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-10-14 |
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-10-14 |
-| [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-10-14 |
+| [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-10-14 |
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-10-14 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-14 |
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-10-14 |

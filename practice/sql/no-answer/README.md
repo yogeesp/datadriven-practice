@@ -1,8 +1,8 @@
-# Timeout Status Records
+# No Answer
 
-*Unknown status in the health records.*
+*We asked the servers if they were okay*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/timeout_status_records)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/no_answer)
 
 ## How it went
 
