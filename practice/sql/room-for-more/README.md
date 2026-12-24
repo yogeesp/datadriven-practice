@@ -1,8 +1,8 @@
-# Q2 Search Volume
+# Room for More
 
-*Q2 search volume. The numbers.*
+*Your spring searches take up space*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/q2_search_volume)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/room_for_more)
 
 ## How it went
 
