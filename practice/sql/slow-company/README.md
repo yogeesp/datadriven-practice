@@ -1,8 +1,8 @@
-# Longest Deploy With Full Identifier
+# Slow Company
 
-*The longest deployment. Full ID.*
+*The longest deployment barely won*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/longest_deploy_with_full_identifier)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/slow_company)
 
 ## How it went
 

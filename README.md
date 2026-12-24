@@ -264,7 +264,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-08-10 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-08-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-08-10 |
-| [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-08-08 |
+| [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-08-08 |
 | [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-08-08 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-07-24 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-07-24 |
