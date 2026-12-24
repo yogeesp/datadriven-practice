@@ -1,8 +1,8 @@
-# CDN Image Request Paths
+# Pictures from the Edge
 
-*CDN image traffic. Every path.*
+*Our pictures really get around*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/cdn_image_request_paths)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/pictures_from_the_edge)
 
 ## How it went
 

@@ -295,7 +295,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-04-29 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-04-29 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-04-28 |
-| [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-04-28 |
+| [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-04-28 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-04-28 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-04-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-04-22 |
