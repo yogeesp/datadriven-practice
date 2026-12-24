@@ -144,7 +144,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-09-11 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-09-11 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-09-11 |
-| [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-09-11 |
+| [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-09-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-09-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-11 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-09-11 |

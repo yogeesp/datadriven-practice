@@ -1,8 +1,8 @@
-# Low Severity DQ Checks
+# Crying Wolf
 
-*Low severity checks. All of them.*
+*These alarms sweat the small stuff*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_severity_dq_checks)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/crying_wolf)
 
 ## How it went
 
