@@ -1,8 +1,8 @@
-# Second Highest Value
+# Happy Enough
 
-*Almost the top. Not quite.*
+*Work has only felt better once*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/second_highest_value)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/happy_enough)
 
 ## How it went
 
