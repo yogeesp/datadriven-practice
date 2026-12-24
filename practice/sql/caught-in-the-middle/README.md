@@ -1,8 +1,8 @@
-# The Weight of Between
+# Caught in the Middle
 
-*Between the floor and the ceiling, the ledger keeps its quiet accounts. Sort what rests there.*
+*Auditors left the biggest bills alone*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_between)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/caught_in_the_middle)
 
 ## How it went
 

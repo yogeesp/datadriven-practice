@@ -191,7 +191,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-08-29 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-08-29 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-08-29 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-08-29 |
+| [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-08-29 |
 | [Just Below the Top](./practice/sql/just-below-the-top) | SQL | Medium | 2026-08-29 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-08-29 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-08-29 |
