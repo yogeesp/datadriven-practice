@@ -163,7 +163,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-06 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-09-05 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-09-04 |
-| [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-09-03 |
+| [Back to Full Volume](./practice/python/back-to-full-volume) | Python | Easy | 2026-09-03 |
 | [Hungry for Opinions](./practice/python/hungry-for-opinions) | Python | Medium | 2026-09-03 |
 | [Power Hungry](./practice/sql/power-hungry) | SQL | Medium | 2026-09-03 |
 | [The Ones That Move](./practice/sql/the-ones-that-move) | SQL | Medium | 2026-09-02 |
