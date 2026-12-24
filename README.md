@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-09-26 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-09-26 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-09-26 |
-| [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-09-26 |
+| [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-09-26 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-09-26 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-09-26 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-09-26 |

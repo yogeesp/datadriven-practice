@@ -1,8 +1,8 @@
-# Log Entries by Level
+# Background Noise
 
-*Info, warn, error, fatal. The breakdown matters.*
+*Our servers might be oversharing*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/log_entries_by_level)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/background_noise)
 
 ## How it went
 
