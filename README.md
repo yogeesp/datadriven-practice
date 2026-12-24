@@ -99,7 +99,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-26 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-26 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-09-26 |
-| [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-09-25 |
+| [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-09-25 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-09-25 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-25 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-09-25 |

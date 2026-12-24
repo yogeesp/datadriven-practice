@@ -1,8 +1,8 @@
-# Search Endpoint Status Distribution
+# Search Party
 
-*One flaky path, and every answer it gave back.*
+*Not every search came back okay*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/search_endpoint_status_distribution)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/search_party)
 
 ## How it went
 
