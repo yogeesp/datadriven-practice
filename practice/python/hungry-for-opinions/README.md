@@ -1,8 +1,8 @@
-# The Top Reviewer
+# Hungry for Opinions
 
-*One restaurant receives the most feedback - which one?*
+*Your angry review made them famous*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_top_reviewer)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/hungry_for_opinions)
 
 ## How it went
 
