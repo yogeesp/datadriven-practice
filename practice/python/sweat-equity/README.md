@@ -1,8 +1,8 @@
-# The Minutes Tracker
+# Sweat Equity
 
-*Some activities eat more time than others.*
+*Even my laziest workout wants credit*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_minutes_tracker)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/sweat_equity)
 
 ## How it went
 
