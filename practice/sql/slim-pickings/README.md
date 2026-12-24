@@ -1,8 +1,8 @@
-# Low Throughput Pipelines
+# Slim Pickings
 
-*Pipelines barely moving data.*
+*Hardly anything came down the pipeline*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/low_throughput_pipelines)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/slim_pickings)
 
 ## How it went
 

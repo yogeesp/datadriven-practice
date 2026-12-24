@@ -102,7 +102,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-09-25 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-09-25 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-25 |
-| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-09-25 |
+| [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-09-25 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-09-25 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-09-25 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-09-25 |
