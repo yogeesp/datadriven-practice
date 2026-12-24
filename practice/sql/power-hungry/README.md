@@ -1,8 +1,8 @@
-# Top CPU Pods per Namespace
+# Power Hungry
 
-*The two most CPU-hungry pods in each namespace.*
+*Two programs are eating everyone's lunch*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_cpu_pods_per_namespace)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/power_hungry)
 
 ## How it went
 
