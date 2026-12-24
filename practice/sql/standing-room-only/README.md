@@ -1,8 +1,8 @@
-# Compute Nodes in Key Regions
+# Standing Room Only
 
-*Compute nodes across the key regions.*
+*Don't send Europe any more traffic*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/compute_nodes_in_key_regions)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/standing_room_only)
 
 ## How it went
 
