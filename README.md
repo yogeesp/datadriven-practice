@@ -300,7 +300,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-04-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-04-22 |
 | [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-04-22 |
-| [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-04-22 |
+| [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-04-22 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-04-22 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-04-22 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-04-22 |

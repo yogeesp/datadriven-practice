@@ -1,8 +1,8 @@
-# Average API Latency by Year
+# Showing Its Age
 
-*Latency year over year. Is it getting better?*
+*Some endpoints age better than others*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_api_latency_by_year)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/showing_its_age)
 
 ## How it went
 
