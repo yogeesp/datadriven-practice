@@ -278,7 +278,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Tally Counter](./practice/python/the-tally-counter) | Python | Easy | 2026-05-22 |
 | [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-05-22 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-05-21 |
-| [User Roster](./practice/sql/user-roster) | SQL | Easy | 2026-05-21 |
+| [Where Everyone Stands](./practice/sql/where-everyone-stands) | SQL | Easy | 2026-05-21 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-05-21 |
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-05-20 |
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-05-19 |

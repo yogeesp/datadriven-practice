@@ -1,8 +1,8 @@
-# User Roster
+# Where Everyone Stands
 
-*Which account states are bleeding users?*
+*Your account is in the minority*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/user_roster)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/where_everyone_stands)
 
 ## How it went
 
