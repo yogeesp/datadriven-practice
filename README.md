@@ -200,7 +200,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-08-29 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-08-29 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-08-29 |
-| [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-27 |
+| [Room for Giants](./practice/sql/room-for-giants) | SQL | Easy | 2026-08-27 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-08-26 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-08-26 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-08-26 |

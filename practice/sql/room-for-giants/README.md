@@ -1,8 +1,8 @@
-# Top 100 Batch Jobs Total Output
+# Room for Giants
 
-*The heaviest work on the platform, ties and all, in one number.*
+*Somebody planned for smaller batch jobs*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_100_batch_jobs_total_output)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/room_for_giants)
 
 ## How it went
 
