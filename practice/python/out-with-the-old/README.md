@@ -1,8 +1,8 @@
-# Sanitize Field
+# Out With the Old
 
-*Dirty input. Clean output.*
+*He got replaced everywhere at once*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/sanitize_field)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/out_with_the_old)
 
 ## How it went
 
