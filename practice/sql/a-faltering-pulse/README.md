@@ -1,8 +1,8 @@
-# Auth Service Health Checks
+# A Faltering Pulse
 
-*One service. Full audit trail.*
+*Sometimes the right password is wrong*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/auth_service_health_checks)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/a_faltering_pulse)
 
 ## How it went
 
