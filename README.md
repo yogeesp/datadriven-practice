@@ -118,7 +118,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Missing Number](./practice/python/the-missing-number) | Python | Hard | 2026-09-23 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-09-23 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-09-21 |
-| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-09-21 |
+| [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-09-21 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-09-21 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-09-21 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-09-21 |

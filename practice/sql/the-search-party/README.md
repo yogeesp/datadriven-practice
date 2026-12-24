@@ -1,8 +1,8 @@
-# Unique Searchers
+# The Search Party
 
-*How many users actually searched?*
+*Searching twice won't impress anyone*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/unique_searchers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_search_party)
 
 ## How it went
 
