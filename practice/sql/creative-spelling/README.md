@@ -1,8 +1,8 @@
-# Unique Stream Topics
+# Creative Spelling
 
-*A clean inventory of streaming topics.*
+*That's the same topic spelled worse*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/unique_stream_topics)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/creative_spelling)
 
 ## How it went
 
