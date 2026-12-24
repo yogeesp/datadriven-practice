@@ -1,8 +1,8 @@
-# The Floor Price
+# Sky High
 
-*Before the negotiation, find what each provider really charges at its cheapest.*
+*The biggest bill might be nobody's*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_floor_price)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/sky_high)
 
 ## How it went
 
