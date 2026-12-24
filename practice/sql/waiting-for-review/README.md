@@ -1,8 +1,8 @@
-# Reviews Per Reviewer
+# Waiting for Review
 
-*The workload split across reviewers.*
+*Nobody may outwork our best reviewer*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/reviews_per_reviewer)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/waiting_for_review)
 
 ## How it went
 
