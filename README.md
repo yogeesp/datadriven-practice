@@ -62,7 +62,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-10-14 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-14 |
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-10-14 |
-| [Titles Ending With S](./practice/sql/titles-ending-with-s) | SQL | Easy | 2026-10-14 |
+| [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-14 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-10-13 |

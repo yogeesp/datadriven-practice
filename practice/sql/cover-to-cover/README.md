@@ -1,8 +1,8 @@
-# Titles Ending With S
+# Cover to Cover
 
-*Naming conventions. Specifically the plurals.*
+*One typo is hoping you skim*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/titles_ending_with_s)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/cover_to_cover)
 
 ## How it went
 
