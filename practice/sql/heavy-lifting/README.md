@@ -1,8 +1,8 @@
-# High Volume Batch Jobs
+# Heavy Lifting
 
-*Some runs carry the load. Every one of them counts.*
+*Five thousand rows was the warmup*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_volume_batch_jobs)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_lifting)
 
 ## How it went
 
