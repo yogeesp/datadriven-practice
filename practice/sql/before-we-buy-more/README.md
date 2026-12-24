@@ -1,8 +1,8 @@
-# Average GPU Node CPU Usage
+# Before We Buy More
 
-*GPU nodes burning CPU. How much?*
+*The GPUs had better look busy*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_gpu_node_cpu_usage)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_we_buy_more)
 
 ## How it went
 
