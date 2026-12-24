@@ -1,8 +1,8 @@
-# US-East KV Store Entries
+# Before the East Goes Dark
 
-*KV store inventory. us-east-1.*
+*The next outage is our idea*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/us_east_kv_store_entries)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/before_the_east_goes_dark)
 
 ## How it went
 

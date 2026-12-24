@@ -297,7 +297,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-04-28 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-04-28 |
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-04-28 |
-| [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-04-28 |
+| [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-04-28 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-04-22 |
 | [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-04-22 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-04-22 |
