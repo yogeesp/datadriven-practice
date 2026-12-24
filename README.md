@@ -250,7 +250,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-08-15 |
 | [Where We Left Off](./practice/sql/where-we-left-off) | SQL | Medium | 2026-08-15 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-08-14 |
-| [The Deep Dictionary](./practice/python/the-deep-dictionary) | Python | Hard | 2026-08-13 |
+| [Dinner and an Opinion](./practice/python/dinner-and-an-opinion) | Python | Hard | 2026-08-13 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-08-12 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-08-12 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-08-12 |

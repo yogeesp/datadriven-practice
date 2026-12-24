@@ -1,8 +1,8 @@
-# The Deep Dictionary
+# Dinner and an Opinion
 
-*One key goes further than the rest.*
+*The worst cook could still win*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_deep_dictionary)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/dinner_and_an_opinion)
 
 ## How it went
 
