@@ -1,8 +1,8 @@
-# Diverse Shoppers
+# The Wandering Cart
 
-*They shop the whole catalog.*
+*This store rewards the easily bored*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/diverse_shoppers)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_wandering_cart)
 
 ## How it went
 
