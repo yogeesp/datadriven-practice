@@ -202,7 +202,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-08-29 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-08-27 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-08-26 |
-| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-08-26 |
+| [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-08-26 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-08-26 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-08-26 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-08-26 |

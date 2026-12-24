@@ -1,8 +1,8 @@
-# Search Terms Starting With G
+# The Seventh Letter
 
-*Queries starting with 'g'.*
+*Shoppers wanted something starting with G*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/search_terms_starting_with_g)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_seventh_letter)
 
 ## How it went
 
