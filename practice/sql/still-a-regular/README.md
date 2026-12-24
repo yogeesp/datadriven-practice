@@ -1,8 +1,8 @@
-# Repeat Buyers Across Halves
+# Still a Regular
 
-*First half buyer. Second half buyer. Same person.*
+*Half as loyal is loyal enough*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/repeat_buyers_across_halves)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/still_a_regular)
 
 ## How it went
 

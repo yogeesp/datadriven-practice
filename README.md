@@ -155,7 +155,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Long Quiet](./practice/sql/the-long-quiet) | SQL | Hard | 2026-09-11 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-09-11 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-09-10 |
-| [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-09-08 |
+| [Still a Regular](./practice/sql/still-a-regular) | SQL | Medium | 2026-09-08 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-08 |
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-09-07 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-09-06 |
