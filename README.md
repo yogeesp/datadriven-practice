@@ -289,7 +289,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-05-17 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-05-15 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-05-14 |
-| [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-05-14 |
+| [Crowd Favorites](./practice/sql/crowd-favorites) | SQL | Medium | 2026-05-14 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-05-12 |
 | [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-05-10 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-04-29 |

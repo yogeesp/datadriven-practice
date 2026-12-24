@@ -1,8 +1,8 @@
-# Top Per Category
+# Crowd Favorites
 
-*Every category has a champion. Crown them all.*
+*First place needs a bigger shelf*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_per_category)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/crowd_favorites)
 
 ## How it went
 
