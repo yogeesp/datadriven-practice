@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-14 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
-| [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-10-13 |
+| [Shelf Esteem](./practice/sql/shelf-esteem) | SQL | Easy | 2026-10-13 |
 | [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-10-13 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-10-13 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-10-13 |
