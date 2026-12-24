@@ -285,7 +285,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-05-19 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-05-19 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-05-19 |
-| [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-05-18 |
+| [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-05-18 |
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-05-17 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-05-15 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-05-14 |

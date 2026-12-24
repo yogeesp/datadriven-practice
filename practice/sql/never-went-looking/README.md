@@ -1,8 +1,8 @@
-# Silent Users
+# Never Went Looking
 
-*Users who have never typed a query.*
+*They signed up and searched for nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/silent_users)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/never_went_looking)
 
 ## How it went
 
