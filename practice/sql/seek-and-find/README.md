@@ -1,8 +1,8 @@
-# Average Search Results Per User
+# Seek and Find
 
-*How many results per searcher?*
+*The search box plays favorites*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_search_results_per_user)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/seek_and_find)
 
 ## How it went
 
