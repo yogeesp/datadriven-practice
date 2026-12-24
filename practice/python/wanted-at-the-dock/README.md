@@ -1,8 +1,8 @@
-# The Tally Counter
+# Wanted at the Dock
 
-*How many times does a single guest show up to the party?*
+*That barcode looks awfully familiar*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_tally_counter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/wanted_at_the_dock)
 
 ## How it went
 

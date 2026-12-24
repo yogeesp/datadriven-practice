@@ -275,7 +275,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-06-01 |
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-05-26 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-05-23 |
-| [The Tally Counter](./practice/python/the-tally-counter) | Python | Easy | 2026-05-22 |
+| [Wanted at the Dock](./practice/python/wanted-at-the-dock) | Python | Easy | 2026-05-22 |
 | [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-05-22 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-05-21 |
 | [Where Everyone Stands](./practice/sql/where-everyone-stands) | SQL | Easy | 2026-05-21 |
