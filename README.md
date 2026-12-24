@@ -243,7 +243,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Ones That Come Back](./practice/python/the-ones-that-come-back) | Python | Easy | 2026-08-19 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-08-18 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-08-18 |
-| [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-08-17 |
+| [Ringing Off the Hook](./practice/sql/ringing-off-the-hook) | SQL | Medium | 2026-08-17 |
 | [Sweat Equity](./practice/python/sweat-equity) | Python | Easy | 2026-08-16 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-08-15 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-08-15 |

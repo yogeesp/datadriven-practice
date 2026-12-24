@@ -1,8 +1,8 @@
-# High-Traffic Endpoints in February
+# Ringing Off the Hook
 
-*When traffic spikes, some endpoints get buried. How many crossed the line?*
+*79 calls weren't enough*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_traffic_endpoints_in_february)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/ringing_off_the_hook)
 
 ## How it went
 
