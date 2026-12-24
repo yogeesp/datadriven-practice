@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-09-23 |
-| [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-23 |
+| [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-09-23 |
 | [Notably Absent](./practice/python/notably-absent) | Python | Hard | 2026-09-23 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-09-23 |
 | [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-09-21 |

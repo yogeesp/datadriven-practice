@@ -1,8 +1,8 @@
-# Regional Footprint
+# The Eastern Fleet
 
-*Every node costs money. Know what you own.*
+*The East might need more servers*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/regional_footprint)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_eastern_fleet)
 
 ## How it went
 
