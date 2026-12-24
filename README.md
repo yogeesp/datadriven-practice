@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-09-26 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-09-26 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-09-26 |
-| [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-09-26 |
+| [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-09-26 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-26 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-09-26 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-09-26 |

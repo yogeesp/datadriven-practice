@@ -1,8 +1,8 @@
-# Mid-CPU Nodes
+# Busy Enough
 
-*Not the heaviest. Not the lightest. The middle.*
+*Idle servers need not apply*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/mid_cpu_nodes)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/busy_enough)
 
 ## How it went
 
