@@ -1,8 +1,8 @@
-# The Odd Digits
+# Strange Cargo
 
-*Hidden inside a mess of characters are a few odd numbers.*
+*Only the odd ones get out*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_odd_digits)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/strange_cargo)
 
 ## How it went
 

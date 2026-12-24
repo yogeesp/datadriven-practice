@@ -160,7 +160,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [The Long Climb](./practice/sql/the-long-climb) | SQL | Medium | 2026-09-07 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-09-06 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-09-06 |
-| [The Odd Digits](./practice/python/the-odd-digits) | Python | Easy | 2026-09-06 |
+| [Strange Cargo](./practice/python/strange-cargo) | Python | Easy | 2026-09-06 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Hard | 2026-09-05 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-09-04 |
 | [Back to Full Volume](./practice/python/back-to-full-volume) | Python | Easy | 2026-09-03 |
