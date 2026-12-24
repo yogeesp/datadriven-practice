@@ -1,8 +1,8 @@
-# The Merge
+# Split Payments
 
-*Chaos in. Order out.*
+*We get paid from both sides*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_merge)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/split_payments)
 
 ## How it went
 
