@@ -1,8 +1,8 @@
-# Total User Spend
+# Worth Keeping
 
-*Each customer's total. Summarized.*
+*Being a regular really adds up*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/total_user_spend)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/worth_keeping)
 
 ## How it went
 

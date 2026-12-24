@@ -188,7 +188,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-08-29 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-08-29 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-08-29 |
-| [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-08-29 |
+| [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-08-29 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-08-29 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-08-29 |
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-08-29 |
