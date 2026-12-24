@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
-| [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-12-14 |
+| [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-13 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [Counted Once, Remembered Forever](./practice/pipeline_architecture/counted-once-remembered-forever) | Pipeline Architecture | Easy | 2026-12-12 |

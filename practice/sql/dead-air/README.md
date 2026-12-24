@@ -1,8 +1,8 @@
-# Low-Volume Stream Topics
+# Dead Air
 
-*Quiet topics in the stream.*
+*Topics this quiet don't last long*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_volume_stream_topics)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/dead_air)
 
 ## How it went
 
