@@ -1,8 +1,8 @@
-# Average Node Utilization
+# Worlds Apart
 
-*CPU and memory, region by region.*
+*Identical servers lead very different lives*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/average_node_utilization)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/worlds_apart)
 
 ## How it went
 

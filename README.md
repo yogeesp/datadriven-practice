@@ -86,7 +86,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-09-26 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-26 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-09-26 |
-| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-09-26 |
+| [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-09-26 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-09-26 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-09-26 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-09-26 |
