@@ -109,7 +109,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-09-25 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-09-25 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-09-25 |
-| [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-09-25 |
+| [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-09-25 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-09-25 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |

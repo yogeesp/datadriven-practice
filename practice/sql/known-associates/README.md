@@ -1,8 +1,8 @@
-# The Roster
+# Known Associates
 
-*Every department, counted head by head.*
+*HR knows people the platform doesn't*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_roster)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/known_associates)
 
 ## How it went
 
