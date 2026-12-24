@@ -1,8 +1,8 @@
-# Top Device by Sessions
+# Home Screen Advantage
 
-*One device type generates the most sessions.*
+*The laptop is demanding a recount*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/top_device_by_sessions)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/home_screen_advantage)
 
 ## How it went
 

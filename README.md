@@ -106,7 +106,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-09-25 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-09-25 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-09-25 |
-| [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-09-25 |
+| [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-09-25 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-09-25 |
 | [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-09-25 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-09-25 |
