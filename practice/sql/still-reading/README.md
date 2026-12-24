@@ -1,8 +1,8 @@
-# The Engagement Curve
+# Still Reading
 
-*Longer sessions, more pages? Check.*
+*Forgotten tabs look like devoted readers*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_engagement_curve)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/still_reading)
 
 ## How it went
 

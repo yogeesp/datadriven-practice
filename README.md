@@ -231,7 +231,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-08-23 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-08-23 |
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-08-23 |
-| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-08-23 |
+| [Still Reading](./practice/sql/still-reading) | SQL | Hard | 2026-08-23 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-08-22 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-08-22 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-08-22 |
