@@ -1,8 +1,8 @@
-# Low Latency API Calls
+# Quick to Answer
 
-*Fast endpoints. Confirmed fast.*
+*Fast finally has a number*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/low_latency_api_calls)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/quick_to_answer)
 
 ## How it went
 
