@@ -1,8 +1,8 @@
-# View Count Per Page
+# A Fresh Coat of Paint
 
-*Every page has visitors. Some just have more.*
+*The most visited page changes first*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/view_count_per_page)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/a_fresh_coat_of_paint)
 
 ## How it went
 
