@@ -1,8 +1,8 @@
-# New User Purchases
+# New Money
 
-*What's this year's signup cohort worth so far?*
+*The class of 2026 went shopping*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/new_user_purchases)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/new_money)
 
 ## How it went
 
