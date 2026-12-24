@@ -1,8 +1,8 @@
-# Sessions Per Device Type
+# Battle of the Screens
 
-*Sessions, device by device.*
+*The loser gets tested last*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/sessions_per_device_type)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/battle_of_the_screens)
 
 ## How it went
 
