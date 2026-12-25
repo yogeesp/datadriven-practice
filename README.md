@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Last Look](./practice/spark/one-last-look) | Spark | Easy | 2026-12-25 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-25 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-12-25 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-12-25 |
