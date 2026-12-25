@@ -1,6 +1,6 @@
 # The Loudest Failures
 
-*12 months of errors. Which types showed up most?*
+*Somebody here ruined August*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_failures)
 
