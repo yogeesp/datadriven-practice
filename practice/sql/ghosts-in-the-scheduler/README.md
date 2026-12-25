@@ -1,6 +1,6 @@
 # Ghosts in the Scheduler
 
-*It says running. It has been running.*
+*Finished jobs that never clocked out*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/ghosts_in_the_scheduler)
 
