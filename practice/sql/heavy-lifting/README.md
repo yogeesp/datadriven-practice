@@ -1,6 +1,6 @@
 # Heavy Lifting
 
-*Five thousand rows was the warmup*
+*The first 5000 rows are warmup*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/heavy_lifting)
 
