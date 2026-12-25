@@ -1,6 +1,6 @@
 # Where We Left Off
 
-*Every user has a last visit on file. Surface the state you last saw them in.*
+*Support remembers only your last visit*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_we_left_off)
 
