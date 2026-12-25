@@ -1,6 +1,6 @@
 # What Set It Off
 
-*Every build has a cause. Tally the work behind each one.*
+*Every build was provoked*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/what_set_it_off)
 
