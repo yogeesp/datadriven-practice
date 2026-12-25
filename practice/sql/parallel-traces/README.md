@@ -1,6 +1,6 @@
 # Parallel Traces
 
-*Same experiment. Different variants. Who overlaps?*
+*The control group has been talking*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/parallel_traces)
 
