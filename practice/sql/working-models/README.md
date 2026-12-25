@@ -1,6 +1,6 @@
 # Working Models
 
-*Brilliant but unemployed doesn't count*
+*Pray the auditors skip the guessers*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/working_models)
 
