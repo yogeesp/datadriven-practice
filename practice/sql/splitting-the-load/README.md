@@ -1,6 +1,6 @@
 # Splitting the Load
 
-*The heaviest bills each team carries.*
+*The cloud bill names names*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/splitting_the_load)
 
