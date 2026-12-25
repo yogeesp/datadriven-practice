@@ -1,6 +1,6 @@
 # The Blast Radius
 
-*A reliability scoreboard for deploy teams.*
+*Slow services have authors too*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_blast_radius)
 
