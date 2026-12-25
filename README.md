@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-12-25 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-12-25 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-12-25 |
 | [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-12-25 |
