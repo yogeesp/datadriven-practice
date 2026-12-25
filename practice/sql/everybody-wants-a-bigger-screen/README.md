@@ -1,6 +1,6 @@
 # Everybody Wants a Bigger Screen
 
-*The search bar never lies about what people actually want.*
+*Keyboard people would rather be heard*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/everybody_wants_a_bigger_screen)
 
