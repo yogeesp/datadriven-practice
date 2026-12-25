@@ -1,6 +1,6 @@
 # The Vital Signs
 
-*Each check records a verdict. See how they stack up.*
+*Login has been looking pale lately*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_vital_signs)
 
