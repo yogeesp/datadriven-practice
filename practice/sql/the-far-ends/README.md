@@ -1,6 +1,6 @@
 # The Far Ends
 
-*Ordinary hides in the middle. The story is at the extremes.*
+*Normal sized teams need not apply*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_far_ends)
 
