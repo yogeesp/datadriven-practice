@@ -1,6 +1,6 @@
 # Across the Aisles
 
-*The best customers never stay in one aisle.*
+*They only came in for milk*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/across_the_aisles)
 
