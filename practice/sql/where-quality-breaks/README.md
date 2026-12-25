@@ -1,6 +1,6 @@
 # Where Quality Breaks
 
-*Which tables the checks keep flagging.*
+*Bad numbers come from bad homes*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_quality_breaks)
 
