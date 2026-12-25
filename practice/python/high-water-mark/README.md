@@ -1,6 +1,6 @@
 # High Water Mark
 
-*Record heat arrived at minus four*
+*Even the heat record is freezing*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/high_water_mark)
 
