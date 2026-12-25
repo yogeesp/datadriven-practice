@@ -1,6 +1,6 @@
 # Who's Looking
 
-*Every search is a question someone needed answered. Count the people asking.*
+*All those searches came from Gary*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/who_s_looking)
 
