@@ -1,6 +1,6 @@
 # Where the Money Sits
 
-*Every team carries a cost, and some of it is what keeps the servers running.*
+*Every team blamed the servers*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_sits)
 
