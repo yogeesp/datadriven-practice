@@ -1,6 +1,6 @@
 # Full Funnel
 
-*Search. Browse. Buy. Only a few do all three.*
+*Window shoppers won't make this list*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/full_funnel)
 
