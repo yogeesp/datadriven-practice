@@ -1,6 +1,6 @@
 # Two Names on the Ledger
 
-*Two accounts. One ledger. Watch the spend stack up.*
+*They only ever met in accounting*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/two_names_on_the_ledger)
 
