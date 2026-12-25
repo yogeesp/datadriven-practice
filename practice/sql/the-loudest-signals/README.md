@@ -1,6 +1,6 @@
 # The Loudest Signals
 
-*Old news goes quiet.*
+*Ancient history starts six quarters ago*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
 
