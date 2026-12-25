@@ -1,6 +1,6 @@
 # Where the Lines Break
 
-*Every record hides its fields behind noise. Pull the real ones loose.*
+*Whoever logged this loves the spacebar*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/where_the_lines_break)
 
