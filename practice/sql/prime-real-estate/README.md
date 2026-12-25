@@ -1,6 +1,6 @@
 # Prime Real Estate
 
-*Not every screen earns the build. Find the ones that do.*
+*Unpopular gadgets get the ugly Chrome*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/prime_real_estate)
 
