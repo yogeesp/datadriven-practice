@@ -1,6 +1,6 @@
 # Top Shelf
 
-*Buyers need to know ceiling prices before negotiating with vendors.*
+*Even their worst is pretty good*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/top_shelf)
 
