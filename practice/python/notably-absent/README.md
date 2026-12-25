@@ -1,6 +1,6 @@
 # Notably Absent
 
-*Somebody counted and left out seven*
+*Tonight we count the empty chairs*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/notably_absent)
 
