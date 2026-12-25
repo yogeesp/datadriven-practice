@@ -1,6 +1,6 @@
 # The Whole Tab
 
-*Four teams left engineering the bill*
+*4 teams left engineering the bill*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_whole_tab)
 
