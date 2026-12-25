@@ -1,6 +1,6 @@
 # Where the Fleet Lives
 
-*Six regions on the map. Where does the fleet cluster?*
+*Somewhere the cloud is getting crowded*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_fleet_lives)
 
