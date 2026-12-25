@@ -1,6 +1,6 @@
 # Users With API Errors
 
-*Count unique users who have triggered an API error response*
+*It only takes one bad call*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/users_with_api_errors)
 
