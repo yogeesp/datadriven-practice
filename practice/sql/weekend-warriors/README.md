@@ -1,6 +1,6 @@
 # Weekend Warriors
 
-*Weekdays vs. weekends. When does the action really happen?*
+*Monday barely knows these clicks*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/weekend_warriors)
 
