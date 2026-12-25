@@ -1,6 +1,6 @@
 # The Long Wait
 
-*Every route runs at its own pace. Find the ones lagging.*
+*Anybody can be slow once*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_long_wait)
 
