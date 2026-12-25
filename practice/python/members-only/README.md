@@ -1,6 +1,6 @@
 # Members Only
 
-*Every digit wants in. Only the odd ones make the cut.*
+*The bouncer hates even numbers*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/members_only)
 
