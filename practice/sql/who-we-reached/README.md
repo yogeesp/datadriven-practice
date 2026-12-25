@@ -1,6 +1,6 @@
 # Who We Reached
 
-*Monthly reach, campaign by campaign.*
+*You saw this ad last March*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/who_we_reached)
 
