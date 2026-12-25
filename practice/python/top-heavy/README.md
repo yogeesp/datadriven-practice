@@ -1,6 +1,6 @@
 # Top-Heavy
 
-*The widest row leads, and everything below it narrows.*
+*One star carries the whole cast*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/top_heavy)
 
