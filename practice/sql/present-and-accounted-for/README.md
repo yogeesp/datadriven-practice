@@ -1,6 +1,6 @@
 # Present and Accounted For
 
-*Every product lands on the report, even the ones Electronics never touched.*
+*Selling no electronics is no excuse*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/present_and_accounted_for)
 
