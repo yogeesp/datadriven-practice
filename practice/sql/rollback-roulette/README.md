@@ -1,6 +1,6 @@
 # Rollback Roulette
 
-*Some ships sink before they leave the harbor.*
+*Bad deploys go by many names*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/rollback_roulette)
 
