@@ -1,6 +1,6 @@
 # Endless Scroll
 
-*Meet the five sorest thumbs online*
+*Meet the 5 sorest thumbs online*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/endless_scroll)
 
