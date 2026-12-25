@@ -1,6 +1,6 @@
 # Can't Stay Away
 
-*They only closed the app to reopen it*
+*The average user has a life*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/can_t_stay_away)
 
