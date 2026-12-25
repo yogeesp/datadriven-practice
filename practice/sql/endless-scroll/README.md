@@ -1,6 +1,6 @@
 # Endless Scroll
 
-*Some visitors never close the tab. Find the five who go deepest.*
+*Meet the five sorest thumbs online*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/endless_scroll)
 
