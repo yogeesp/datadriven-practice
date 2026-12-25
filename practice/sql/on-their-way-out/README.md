@@ -1,6 +1,6 @@
 # On Their Way Out
 
-*They signed up. They never really showed up.*
+*Signing up was the exciting part*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/on_their_way_out)
 
