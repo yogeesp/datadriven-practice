@@ -1,6 +1,6 @@
 # The Long Climb
 
-*Each purchase stacks on the last. Watch it climb.*
+*Every big spender started with one receipt*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_climb)
 
