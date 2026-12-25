@@ -1,6 +1,6 @@
 # The Loudest Signals
 
-*Ancient history starts six quarters ago*
+*HR considers your glory days expired*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_loudest_signals)
 
