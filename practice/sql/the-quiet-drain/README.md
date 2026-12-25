@@ -1,6 +1,6 @@
 # The Quiet Drain
 
-*Some AWS services quietly drain the budget.*
+*Somewhere the cloud is raining invoices*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_drain)
 
