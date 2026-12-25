@@ -1,6 +1,6 @@
 # Never Went Looking
 
-*They signed up and searched for nothing*
+*They joined a marketplace and froze*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/never_went_looking)
 
