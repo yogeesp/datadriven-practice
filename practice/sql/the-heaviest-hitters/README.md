@@ -1,6 +1,6 @@
 # The Heaviest Hitters
 
-*A handful of impressions earn more than the rest combined. Bring them to the top.*
+*Only three ads make the podium*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heaviest_hitters)
 
