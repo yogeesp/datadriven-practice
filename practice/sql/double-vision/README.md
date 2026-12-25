@@ -1,6 +1,6 @@
 # Double Vision
 
-*Before the records move, the ones wearing the same name twice have to surface.*
+*One inbox is leading several lives*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/double_vision)
 
