@@ -1,6 +1,6 @@
 # The Phantom Readers
 
-*They read everything. They bought nothing.*
+*Our biggest fans never bought anything*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_phantom_readers)
 
