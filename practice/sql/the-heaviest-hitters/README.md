@@ -1,6 +1,6 @@
 # The Heaviest Hitters
 
-*Only three ads make the podium*
+*Only 3 ads make the podium*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heaviest_hitters)
 
