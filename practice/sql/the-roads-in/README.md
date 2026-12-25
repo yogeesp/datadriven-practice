@@ -1,6 +1,6 @@
 # The Roads In
 
-*Every reader arrives from somewhere. Trace where the blog's traffic begins.*
+*The blog knows who sent you*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_roads_in)
 
