@@ -1,6 +1,6 @@
 # The Long Run
 
-*Say it once, then say how many times it kept saying it.*
+*Repeating yourself finally pays off*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_run)
 
