@@ -1,6 +1,6 @@
 # The Weight of a Verdict
 
-*Every run carries the full measure of all who ended the same way.*
+*No run gets judged alone*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_weight_of_a_verdict)
 
