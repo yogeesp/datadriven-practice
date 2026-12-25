@@ -1,6 +1,6 @@
 # Back Again
 
-*Acquisition is expensive. These customers didn't need convincing twice.*
+*Bringing it back doesn't count*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/back_again)
 
