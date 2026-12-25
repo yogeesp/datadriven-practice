@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
