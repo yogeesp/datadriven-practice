@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Going for Bronze](./practice/sql/going-for-bronze) | SQL | Medium | 2026-12-25 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-12-25 |
 | [Steady Money](./practice/sql/steady-money) | SQL | Medium | 2026-12-25 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-12-25 |
