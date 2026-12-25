@@ -1,6 +1,6 @@
 # The Long Tail
 
-*Averages hide the pain. The tail is where SLOs live.*
+*The gateway knows you can hurry*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_long_tail)
 
