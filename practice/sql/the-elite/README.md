@@ -1,6 +1,6 @@
 # The Elite
 
-*The top-scoring models. What's their average?*
+*The smartest machines may repeat school*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_elite)
 
