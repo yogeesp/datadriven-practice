@@ -1,6 +1,6 @@
 # The Undone
 
-*Some migrations don't stick. Count where they keep coming undone.*
+*The database liked itself better before*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_undone)
 
