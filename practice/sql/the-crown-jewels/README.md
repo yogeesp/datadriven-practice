@@ -1,6 +1,6 @@
 # The Crown Jewels
 
-*Revenue crowns the winners. Who sold the most?*
+*Five products paid for the castle*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_crown_jewels)
 
