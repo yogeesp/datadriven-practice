@@ -1,6 +1,6 @@
 # Double Take
 
-*Passed QA twice. That's the problem.*
+*Quality control is repeating itself*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/double_take)
 
