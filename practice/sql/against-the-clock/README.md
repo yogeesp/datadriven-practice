@@ -1,6 +1,6 @@
 # Against the Clock
 
-*Promised by noon. Delivered at midnight.*
+*The job ended before it started*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/against_the_clock)
 
