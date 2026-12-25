@@ -1,6 +1,6 @@
 # High Water
 
-*Every reading remembers the highest that came before.*
+*Numbers fall but the record won't*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/high_water)
 
