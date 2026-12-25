@@ -1,6 +1,6 @@
 # Service Roll Call
 
-*The mesh is sprawling. Find out exactly how many services are actually running.*
+*Saying here twice fools nobody*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/service_roll_call)
 
