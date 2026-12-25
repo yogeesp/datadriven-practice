@@ -1,6 +1,6 @@
 # Ghost Products
 
-*Listed but never sold. The shelves collect dust.*
+*Nobody even bought one by mistake*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/ghost_products)
 
