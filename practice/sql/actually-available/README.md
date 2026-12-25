@@ -1,6 +1,6 @@
 # Actually Available
 
-*The catalog is big. The shelf is smaller.*
+*The computer swears it's in back*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/actually_available)
 
