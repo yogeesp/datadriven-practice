@@ -1,6 +1,6 @@
 # Ebb and Flow
 
-*The rise and fall of revenue, one month against the last.*
+*March money makes April look bad*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/ebb_and_flow)
 
