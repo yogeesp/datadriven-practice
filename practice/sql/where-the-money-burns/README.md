@@ -1,6 +1,6 @@
 # Where the Money Burns
 
-*Some services quietly burn more than the rest.*
+*Pricey services should start worrying*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/where_the_money_burns)
 
