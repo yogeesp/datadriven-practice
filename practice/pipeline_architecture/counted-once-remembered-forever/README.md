@@ -1,6 +1,6 @@
 # Counted Once, Remembered Forever
 
-*Nobody trades stocks without two witnesses*
+*Nobody trades stocks without 2 witnesses*
 
 [Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/counted_once_remembered_forever)
 
