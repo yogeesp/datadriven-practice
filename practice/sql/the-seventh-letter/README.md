@@ -1,6 +1,6 @@
 # The Seventh Letter
 
-*Shoppers wanted something starting with G*
+*Your search for gnomes is next*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_seventh_letter)
 
