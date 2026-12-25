@@ -1,6 +1,6 @@
 # Engagement Gap
 
-*Zero transactions is still a data point. Count everyone.*
+*Even the cheapskates made the list*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/engagement_gap)
 
