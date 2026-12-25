@@ -1,6 +1,6 @@
 # Nobody Was Watching
 
-*Every release shipped clean. Not one had a tripwire set. Find the ones flying blind.*
+*Zero alerts was the bad news*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/nobody_was_watching)
 
