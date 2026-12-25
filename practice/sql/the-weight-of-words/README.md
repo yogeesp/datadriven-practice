@@ -1,6 +1,6 @@
 # The Weight of Words
 
-*Verbose commits. Risky changes?*
+*Fixed stuff was all he wrote*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_weight_of_words)
 
