@@ -1,6 +1,6 @@
 # High Water Mark
 
-*Even below zero, one reading still stands above the rest.*
+*Record heat arrived at minus four*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/high_water_mark)
 
