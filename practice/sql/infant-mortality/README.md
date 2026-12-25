@@ -1,6 +1,6 @@
 # Infant Mortality
 
-*The youngest ones break first.*
+*Newborn servers catch everything going around*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/infant_mortality)
 
