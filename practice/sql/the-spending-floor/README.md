@@ -1,6 +1,6 @@
 # The Spending Floor
 
-*Everyone has a smallest purchase.*
+*Pricing wants your tiniest receipt*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_spending_floor)
 
