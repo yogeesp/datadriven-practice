@@ -1,6 +1,6 @@
 # What's in a Name
 
-*The first letter is a fingerprint. Read the crowd by it.*
+*The alphabet has always played favorites*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/what_s_in_a_name)
 
