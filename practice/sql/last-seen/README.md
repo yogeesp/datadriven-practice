@@ -1,6 +1,6 @@
 # Last Seen
 
-*Everyone has a most recent session.*
+*Your past keeps logging back in*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/last_seen)
 
