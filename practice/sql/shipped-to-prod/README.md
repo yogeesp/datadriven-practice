@@ -1,6 +1,6 @@
 # Shipped to Prod
 
-*Every environment keeps its own tally. Read the funnel.*
+*Is anyone still using staging*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/shipped_to_prod)
 
