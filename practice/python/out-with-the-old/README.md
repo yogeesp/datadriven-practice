@@ -1,6 +1,6 @@
 # Out With the Old
 
-*He got replaced everywhere at once*
+*Every love letter now says Linda*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/out_with_the_old)
 
