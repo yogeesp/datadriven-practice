@@ -1,6 +1,6 @@
 # The Repeat Offenders
 
-*Repetition is a clue.*
+*Innocent until seen again*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_repeat_offenders)
 
