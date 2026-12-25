@@ -1,6 +1,6 @@
 # The Ones That Come Back
 
-*In a column that promised uniqueness, some values kept their seat. Name them.*
+*We only issued that ID once*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_ones_that_come_back)
 
