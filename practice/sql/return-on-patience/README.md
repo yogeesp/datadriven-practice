@@ -1,6 +1,6 @@
 # Return on Patience
 
-*Every call counts. Not every call lands.*
+*Please hold for your error*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/return_on_patience)
 
