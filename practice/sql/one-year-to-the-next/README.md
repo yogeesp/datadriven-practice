@@ -1,6 +1,6 @@
 # One Year to the Next
 
-*This year versus last year. Growing or shrinking?*
+*Growth took most days off*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/one_year_to_the_next)
 
