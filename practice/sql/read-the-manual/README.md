@@ -1,6 +1,6 @@
 # Read the Manual
 
-*Some titles promise to walk you through it. Count the ones that say so out loud.*
+*Somewhere in there it says how*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/read_the_manual)
 
