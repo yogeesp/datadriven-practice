@@ -1,6 +1,6 @@
 # Power Hungry
 
-*Two programs are eating everyone's lunch*
+*2 programs are eating everyone's lunch*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/power_hungry)
 
