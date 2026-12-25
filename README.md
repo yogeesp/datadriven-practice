@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-12-25 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-12-25 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
