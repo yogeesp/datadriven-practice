@@ -1,6 +1,6 @@
 # Poles Apart
 
-*Two extremes, one result: the busiest tokens and the quietest.*
+*Beware the admin who never calls*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/poles_apart)
 
