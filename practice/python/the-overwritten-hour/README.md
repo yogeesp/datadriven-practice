@@ -1,6 +1,6 @@
 # The Overwritten Hour
 
-*The log wrapped on itself. The order is still there, just not where you would look.*
+*This timeline begins in the middle*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_overwritten_hour)
 
