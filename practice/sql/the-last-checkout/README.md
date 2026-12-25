@@ -1,6 +1,6 @@
 # The Last Checkout
 
-*Their last visit. Everything in the bag.*
+*Goodbye looked like any other purchase*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_last_checkout)
 
