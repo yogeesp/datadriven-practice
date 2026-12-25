@@ -1,6 +1,6 @@
 # Open Wounds
 
-*Every service has one alarm that was never silenced. Find the one that has been screaming the longest.*
+*How long has that been beeping*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/open_wounds)
 
