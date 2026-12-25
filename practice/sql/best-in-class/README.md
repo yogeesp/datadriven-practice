@@ -1,6 +1,6 @@
 # Best in Class
 
-*Every category crowns exactly one earner. Find who wears it.*
+*Every aisle has a breadwinner*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/best_in_class)
 
