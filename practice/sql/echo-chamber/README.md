@@ -1,6 +1,6 @@
 # Echo Chamber
 
-*Same status, same pattern. Coincidence?*
+*Different calls got the same excuse*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/echo_chamber)
 
