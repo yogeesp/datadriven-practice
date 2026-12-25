@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-25 |
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-12-25 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-25 |
 | [The February Offer](./practice/sql/the-february-offer) | SQL | Easy | 2026-12-25 |
