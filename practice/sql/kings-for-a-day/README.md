@@ -1,6 +1,6 @@
 # Kings for a Day
 
-*Every day, one job moves more rows than all the rest.*
+*Heavy lifting wins you until midnight*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/kings_for_a_day)
 
