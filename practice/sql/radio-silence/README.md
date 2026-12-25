@@ -1,6 +1,6 @@
 # Radio Silence
 
-*Somewhere between two commits everyone vanished*
+*Somewhere between 2 commits everyone vanished*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/radio_silence)
 
