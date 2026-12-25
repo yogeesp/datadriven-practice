@@ -1,6 +1,6 @@
 # The Spending Rhythm
 
-*Every month tells a spending story, user by user.*
+*Finance noticed your wild December*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_spending_rhythm)
 
