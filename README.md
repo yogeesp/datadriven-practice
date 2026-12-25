@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-12-25 |
 | [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2026-12-25 |
 | [One Last Look](./practice/spark/one-last-look) | Spark | Easy | 2026-12-25 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-25 |
