@@ -1,6 +1,6 @@
 # First Among Equals
 
-*When more than one product wears the crown, name every one of them.*
+*They outsold everything except each other*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/first_among_equals)
 
