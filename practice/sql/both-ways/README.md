@@ -1,6 +1,6 @@
 # Both Ways
 
-*Money flows in and money flows back. Reconcile the day.*
+*Refunds never check the calendar*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/both_ways)
 
