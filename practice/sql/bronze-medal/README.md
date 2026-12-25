@@ -1,6 +1,6 @@
 # Bronze Medal
 
-*Only the top few clear the bar.*
+*No cloud bill wants this podium*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/bronze_medal)
 
