@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-12-25 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-12-25 |
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-25 |
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-12-25 |
