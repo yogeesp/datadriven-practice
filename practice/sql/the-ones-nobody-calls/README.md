@@ -1,6 +1,6 @@
 # The Ones Nobody Calls
 
-*The POST paths the traffic forgot.*
+*Silence is grounds for shutdown*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_nobody_calls)
 
