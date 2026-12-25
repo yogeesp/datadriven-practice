@@ -1,6 +1,6 @@
 # Whale Watch
 
-*The accounts driving the top line.*
+*Twelve purchases still makes you plankton*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/whale_watch)
 
