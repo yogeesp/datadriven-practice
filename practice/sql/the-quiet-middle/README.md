@@ -1,6 +1,6 @@
 # The Quiet Middle
 
-*Not the biggest, not the smallest. The overlooked middle.*
+*Being unremarkable got them audited*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_quiet_middle)
 
