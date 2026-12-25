@@ -1,6 +1,6 @@
 # Price Check
 
-*Priced to sell or priced to sit?*
+*Free still needs a price tag*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/price_check)
 
