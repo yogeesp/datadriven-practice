@@ -1,6 +1,6 @@
 # Where Users Linger
 
-*Attention is the scarcest resource. Find the platform that holds it longest.*
+*Putting this phone down takes longer*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_users_linger)
 
