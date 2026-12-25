@@ -1,6 +1,6 @@
 # Three Peaks
 
-*Finance wants your three worst months*
+*Finance wants your 3 worst months*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/three_peaks)
 
