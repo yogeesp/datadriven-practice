@@ -1,6 +1,6 @@
 # Loyalty's Double Tap
 
-*When a nudge and a banner team up.*
+*Loyalty never spared anyone the ads*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/loyalty_s_double_tap)
 
