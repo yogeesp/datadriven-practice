@@ -1,6 +1,6 @@
 # Where You Stand
 
-*Each service versus its region's average.*
+*That server is only slow here*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/where_you_stand)
 
