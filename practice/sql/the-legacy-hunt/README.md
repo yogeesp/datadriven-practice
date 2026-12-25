@@ -1,6 +1,6 @@
 # The Legacy Hunt
 
-*Old data. Still matters.*
+*The old scheduler owes us dates*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_legacy_hunt)
 
