@@ -1,6 +1,6 @@
 # Three Peaks
 
-*Every team's steepest months, and nothing below them.*
+*Finance wants your three worst months*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/three_peaks)
 
