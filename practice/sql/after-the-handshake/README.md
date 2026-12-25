@@ -1,6 +1,6 @@
 # After the Handshake
 
-*The first call is a promise. Judge the ones that follow.*
+*The first call always flatters*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/after_the_handshake)
 
