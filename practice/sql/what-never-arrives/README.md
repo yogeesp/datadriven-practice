@@ -1,6 +1,6 @@
 # What Never Arrives
 
-*Every run reads more than it delivers. Find the pipelines bleeding the most between the door and the destination.*
+*The pipeline lost data and bragged*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/what_never_arrives)
 
