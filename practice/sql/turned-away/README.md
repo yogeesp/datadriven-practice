@@ -1,6 +1,6 @@
 # Turned Away
 
-*Every gate keeps a record of who it stopped.*
+*Some clients asked once too often*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/turned_away)
 
