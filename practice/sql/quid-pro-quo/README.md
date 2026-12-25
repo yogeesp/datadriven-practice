@@ -1,6 +1,6 @@
 # Quid Pro Quo
 
-*Who keeps turning up on the same code?*
+*Friends don't let friends fail review*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/quid_pro_quo)
 
