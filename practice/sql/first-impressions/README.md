@@ -1,6 +1,6 @@
 # First Impressions
 
-*Just the first 3 characters. That is all.*
+*Shoppers never see the fourth letter*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/first_impressions)
 
