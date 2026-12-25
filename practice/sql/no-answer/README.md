@@ -1,6 +1,6 @@
 # No Answer
 
-*We asked the servers if they were okay*
+*We asked if they were okay*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/no_answer)
 
