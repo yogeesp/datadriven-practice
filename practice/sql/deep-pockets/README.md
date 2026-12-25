@@ -1,6 +1,6 @@
 # Deep Pockets
 
-*One month, every customer, every dollar accounted for.*
+*Meet the customers who bankrolled March*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/deep_pockets)
 
