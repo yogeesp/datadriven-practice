@@ -1,6 +1,6 @@
 # The Crown Jewels
 
-*Five products paid for the castle*
+*5 products paid for the castle*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_crown_jewels)
 
