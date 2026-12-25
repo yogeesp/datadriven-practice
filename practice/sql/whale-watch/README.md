@@ -1,6 +1,6 @@
 # Whale Watch
 
-*Twelve purchases still makes you plankton*
+*12 purchases still makes you plankton*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/whale_watch)
 
