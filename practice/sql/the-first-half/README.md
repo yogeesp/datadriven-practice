@@ -1,6 +1,6 @@
 # The First Half
 
-*New arrivals during one specific window.*
+*Somehow it lasts 7 months*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_first_half)
 
