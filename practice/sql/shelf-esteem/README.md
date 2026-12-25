@@ -1,6 +1,6 @@
 # Shelf Esteem
 
-*Three stars still gets you featured*
+*3 stars still gets you featured*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/shelf_esteem)
 
