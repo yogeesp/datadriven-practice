@@ -1,6 +1,6 @@
 # The Ones Who Finish
 
-*Plenty of members press play. Far fewer reach the final rep. Find the formats that hold them.*
+*Pressing play was the easy part*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_finish)
 
