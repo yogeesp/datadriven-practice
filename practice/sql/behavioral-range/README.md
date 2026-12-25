@@ -1,6 +1,6 @@
 # Behavioral Range
 
-*Power users don't just visit more. They do more things.*
+*I only know how to click*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/behavioral_range)
 
