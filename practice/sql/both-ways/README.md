@@ -1,6 +1,6 @@
 # Both Ways
 
-*Refunds never check the calendar*
+*Some money walks back out*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/both_ways)
 
