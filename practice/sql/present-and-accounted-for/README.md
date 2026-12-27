@@ -1,6 +1,6 @@
 # Present and Accounted For
 
-*Selling no electronics is no excuse*
+*Selling nothing is no excuse*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/present_and_accounted_for)
 
