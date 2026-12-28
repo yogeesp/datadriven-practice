@@ -2,7 +2,7 @@
 
 *Make the check out to nobody*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/nobody_s_byline)
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/nobody_s_byline)
 
 ## How it went
 
