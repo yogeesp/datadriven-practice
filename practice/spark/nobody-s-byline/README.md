@@ -2,7 +2,7 @@
 
 *Make the check out to nobody*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/nobody_s_byline)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/nobody_s_byline)
 
 ## How it went
 
