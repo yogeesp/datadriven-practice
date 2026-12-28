@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
-| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
+| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Hard | 2026-12-20 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-12-17 |
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-17 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
