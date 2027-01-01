@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Hard | 2026-12-29 |
 | [Nobody's Byline](./practice/spark/nobody-s-byline) | Spark | Easy | 2026-12-26 |
