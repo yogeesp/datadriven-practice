@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yogeesp), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Almost Too Much](./practice/python/almost-too-much) | Python | Medium | 2027-01-02 |
 | [Below the Boardroom](./practice/sql/below-the-boardroom) | SQL | Easy | 2027-01-02 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
